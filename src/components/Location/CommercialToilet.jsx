@@ -25,14 +25,14 @@ export default function CommercialToilet({ city }) {
             ],
         },
         {
-            id: 2,
-            icon: "mall",
-            title: "Shopping Malls & Retail Complexes",
-            image: "/industry/mall.webp",
-            imageAlt: "Premium toilet cubicles for shopping malls and retail complexes",
+            id: 4,
+            icon: "hospital",
+            title: "Hospitals & Healthcare Facilities",
+            image: "/industry/hospital.webp",
+            imageAlt: "Hygienic toilet cubicle systems for hospitals and healthcare facilities",
             paragraphs: [
-                "Shopping malls and retail establishments require durable restroom solutions that can handle frequent daily usage.",
-                "Our commercial toilet cubicles are suitable for shopping malls, supermarkets, retail outlets and entertainment centres where functionality, maintenance and aesthetics are important.",
+                "Healthcare establishments require practical restroom partition systems that support hygiene, privacy and convenient maintenance.",
+                "Our toilet cubicle solutions can be planned for hospitals, clinics, healthcare centres and other medical facilities according to their space and functional requirements.",
             ],
         },
         {
@@ -47,14 +47,14 @@ export default function CommercialToilet({ city }) {
             ],
         },
         {
-            id: 4,
-            icon: "hospital",
-            title: "Hospitals & Healthcare Facilities",
-            image: "/industry/hospital.webp",
-            imageAlt: "Hygienic toilet cubicle systems for hospitals and healthcare facilities",
+            id: 2,
+            icon: "mall",
+            title: "Shopping Malls & Retail Complexes",
+            image: "/industry/mall.webp",
+            imageAlt: "Premium toilet cubicles for shopping malls and retail complexes",
             paragraphs: [
-                "Healthcare establishments require practical restroom partition systems that support hygiene, privacy and convenient maintenance.",
-                "Our toilet cubicle solutions can be planned for hospitals, clinics, healthcare centres and other medical facilities according to their space and functional requirements.",
+                "Shopping malls and retail establishments require durable restroom solutions that can handle frequent daily usage.",
+                "Our commercial toilet cubicles are suitable for shopping malls, supermarkets, retail outlets and entertainment centres where functionality, maintenance and aesthetics are important.",
             ],
         },
         {
@@ -83,7 +83,7 @@ export default function CommercialToilet({ city }) {
             id: 7,
             icon: "factory",
             title: "Factories & Industrial Facilities",
-            image: "/industry/factory.webp",
+            image: "/industry/mall.webp",
             imageAlt: "Durable toilet cubicle systems for factories and industrial facilities",
             paragraphs: [
                 "Manufacturing facilities, warehouses and industrial establishments require practical toilet cubicle solutions for employee washrooms and common restroom areas.",
@@ -94,7 +94,7 @@ export default function CommercialToilet({ city }) {
             id: 8,
             icon: "restaurant",
             title: "Restaurants & Food Establishments",
-            image: "/industry/restaurant.webp",
+            image: "/industry/hotel.webp",
             imageAlt: "Modern toilet cubicles for restaurants and food establishments",
             paragraphs: [
                 "Restaurants, food courts, cafes and hospitality businesses require compact and functional restroom solutions.",

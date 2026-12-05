@@ -4,11 +4,7 @@ import { notFound, redirect } from "next/navigation";
 
 import ToiletPartitionsLocation from "@/components/Location/ToiletPartitionsLocation";
 import ToiletCubiclesLocation from "@/components/Location/ToiletCubiclesLocation";
-import partitionCities, {
-  cubicleCities,
-  commercialToilet,
-  restroomCubicle
-} from "@/components/Location/city";
+import partitionCities, { cubicleCities, commercialToilet, restroomCubicle } from "@/components/Location/city";
 import CommercialToilet from "@/components/Location/CommercialToilet";
 import RestroomCubicle from "@/components/Location/RestroomCubicle";
 

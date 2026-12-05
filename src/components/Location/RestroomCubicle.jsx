@@ -16,7 +16,6 @@ import { FaCheckCircle, FaMapMarkerAlt } from "react-icons/fa";
 import Partners from "../home/Partners";
 
 export default function RestroomCubicle({ city = "Delhi" }) {
-
     const restroomIndustries = [
         {
             id: 1,
@@ -30,14 +29,14 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             ],
         },
         {
-            id: 2,
-            icon: "mall",
-            title: "Shopping Malls & Retail Complexes",
-            image: "/industry/mall.webp",
-            imageAlt: "Restroom cubicles for shopping malls and retail complexes",
+            id: 4,
+            icon: "hospital",
+            title: "Hospitals & Healthcare Facilities",
+            image: "/industry/hospital.webp",
+            imageAlt: "Restroom cubicles for hospitals and healthcare facilities",
             paragraphs: [
-                "Shopping malls and retail establishments require functional restroom facilities that can accommodate frequent visitor movement.",
-                "Our restroom cubicle solutions are suitable for shopping malls, supermarkets, retail outlets and entertainment centres where durability, maintenance and appearance are important.",
+                "Healthcare facilities require restroom solutions that support hygiene, privacy and convenient maintenance.",
+                "Our restroom cubicle systems can be planned for hospitals, clinics, medical centres and healthcare establishments according to their specific requirements.",
             ],
         },
         {
@@ -52,14 +51,14 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             ],
         },
         {
-            id: 4,
-            icon: "hospital",
-            title: "Hospitals & Healthcare Facilities",
-            image: "/industry/hospital.webp",
-            imageAlt: "Restroom cubicles for hospitals and healthcare facilities",
+            id: 2,
+            icon: "mall",
+            title: "Shopping Malls & Retail Complexes",
+            image: "/industry/mall.webp",
+            imageAlt: "Restroom cubicles for shopping malls and retail complexes",
             paragraphs: [
-                "Healthcare facilities require restroom solutions that support hygiene, privacy and convenient maintenance.",
-                "Our restroom cubicle systems can be planned for hospitals, clinics, medical centres and healthcare establishments according to their specific requirements.",
+                "Shopping malls and retail establishments require functional restroom facilities that can accommodate frequent visitor movement.",
+                "Our restroom cubicle solutions are suitable for shopping malls, supermarkets, retail outlets and entertainment centres where durability, maintenance and appearance are important.",
             ],
         },
         {
@@ -88,7 +87,7 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             id: 7,
             icon: "factory",
             title: "Industrial & Manufacturing Facilities",
-            image: "/industry/factory.webp",
+            image: "/industry/office.webp",
             imageAlt: "Restroom cubicles for industrial and manufacturing facilities",
             paragraphs: [
                 "Factories, warehouses and manufacturing units require practical restroom facilities for employees and visitors.",
@@ -99,7 +98,7 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             id: 8,
             icon: "restaurant",
             title: "Restaurants & Food Courts",
-            image: "/industry/restaurant.webp",
+            image: "/industry/mall.webp",
             imageAlt: "Modern restroom cubicles for restaurants and food courts",
             paragraphs: [
                 "Restaurants, cafes, food courts and hospitality businesses require compact and functional restroom facilities.",
@@ -250,19 +249,6 @@ export default function RestroomCubicle({ city = "Delhi" }) {
         },
     ];
 
-    const customizationOptions = [
-        "Cubicle dimensions and configurations",
-        "Panel material and thickness",
-        "Door size and opening direction",
-        "Structural support selection",
-        "Hardware and accessory requirements",
-        "Colour and finish selection",
-        "Floor-mounted and supported configurations",
-        "Urinal partition arrangements",
-        "Children's restroom configurations",
-        "Project-specific design requirements",
-    ];
-
     const whyChooseData = [
         {
             id: 1,
@@ -372,58 +358,6 @@ export default function RestroomCubicle({ city = "Delhi" }) {
         },
     ];
 
-    const delhiLocations = [
-        {
-            id: 1,
-            title: "Central & South Delhi",
-            areas: [
-                "Connaught Place",
-                "Karol Bagh",
-                "Nehru Place",
-                "Saket",
-                "Hauz Khas",
-                "Vasant Kunj",
-                "Okhla",
-            ],
-        },
-        {
-            id: 2,
-            title: "West & North Delhi",
-            areas: [
-                "Rohini",
-                "Pitampura",
-                "Janakpuri",
-                "Dwarka",
-                "Kirti Nagar",
-                "Naraina",
-                "Wazirpur",
-            ],
-        },
-        {
-            id: 3,
-            title: "East Delhi & Industrial Areas",
-            areas: [
-                "Patparganj",
-                "Mayur Vihar",
-                "Shahdara",
-                "Bawana",
-                "Narela",
-                "Mayapuri",
-            ],
-        },
-        {
-            id: 4,
-            title: "Commercial & Business Districts",
-            areas: [
-                "Aerocity",
-                "New Delhi",
-                "Bhikaji Cama Place",
-                "Barakhamba Road",
-                "Connaught Place",
-            ],
-        },
-    ];
-
     const restroomFAQs = [
         {
             id: 1,
@@ -488,8 +422,6 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 "Share your project location, restroom layout, required quantity and preferred specifications through the Cubiloo Cubicles enquiry form or contact team to request a quotation.",
         },
     ];
-
-    const isDelhi = city.trim().toLowerCase() === "delhi";
 
     return (
         <>
