@@ -132,8 +132,9 @@ h6 {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 1050px;
+  max-width: 900px;
   padding: 50px 25px;
+  border-radius:20px;
   text-align: center;
   display: flex;
   align-items: center;
@@ -141,8 +142,8 @@ h6 {
   justify-content: center;
   background: radial-gradient(
     ellipse at center,
-    rgba(247, 245, 239, 0.72) 0%,
-    rgba(247, 245, 239, 0.42) 60%,
+    rgba(247, 245, 239, 0.72) 100%,
+    rgba(247, 245, 239, 0.42) 100%,
     transparent 100%
   );
 }

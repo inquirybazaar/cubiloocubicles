@@ -11,7 +11,7 @@ const supplyItems = [
     description:
       "Durable, functional and aesthetic cubicle solutions for commercial restrooms.",
     icon: PanelsTopLeft,
-    href: "/toilet-cubicles-manufacturers-in-delhi/",
+    href: "/toilet-cubicles-manufacturers-in-delhi",
   },
   {
     id: "02",
@@ -87,7 +87,7 @@ export default function SupplyNetwork() {
                   {/* Icon */}
                   <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-[22px] bg-[#F0F2C0] transition-transform duration-500 group-hover:scale-105 md:h-[95px] md:w-[95px]">
                     <Icon
-                    
+
                       strokeWidth={1.35}
                       className="text-[#34400B] md:size-10"
                     />
