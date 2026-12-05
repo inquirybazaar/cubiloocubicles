@@ -565,7 +565,7 @@ export default function CommercialToilet({ city }) {
 
                 ctaText="Get in Touch"
 
-                ctaLink="/contact"
+                ctaLink="/contact-us"
             />
 
             <Partners />
@@ -621,7 +621,7 @@ export default function CommercialToilet({ city }) {
                 title={`Get Customized Restroom Cubicle Solutions in ${city}`}
                 description="Contact us today for product information, project consultation and customized quotations."
                 buttonText="Get a Quote"
-                buttonLink="/contact"
+                buttonLink="/contact-us"
                 phoneNumber="+919797977832"
                 phoneText="+91 97979 77832"
             />
@@ -636,7 +636,7 @@ export default function CommercialToilet({ city }) {
                 ctaTitle="Still Have Questions?"
                 ctaDescription="Speak with our team for expert guidance, product recommendations and customized quotations for your commercial restroom project."
                 buttonText="Contact Our Team"
-                buttonLink="/contact"
+                buttonLink="/contact-us"
                 whatsappText="WhatsApp Us"
                 whatsappNumber="917837830803"
                 whatsappMessage={`Hello Cubiloo Cubicles, I have some questions regarding commercial toilet cubicle solutions in ${city}. Please assist me.`}

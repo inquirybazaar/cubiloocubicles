@@ -49,7 +49,7 @@ const actions = [
     {
         title: "Instant Quote",
         icon: FiFileText,
-        href: "/contact?type=quote",
+        href: "/contact-us?type=quote",
         primary: true,
     },
     {

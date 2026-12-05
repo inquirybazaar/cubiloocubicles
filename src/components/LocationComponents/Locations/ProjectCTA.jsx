@@ -35,7 +35,7 @@ export default function ProjectCTA({
     title = "Get Customized Restroom Cubicle Solutions in Delhi",
     description = "Contact us today for product information, project consultation and customized quotations.",
     buttonText = "Get a Quote",
-    buttonLink = "/contact",
+    buttonLink = "/contact-us",
     phoneNumber = "+919797977832",
     phoneText = "+91 97979 77832",
     socialLinks = SOCIAL_LINKS,

@@ -71,7 +71,7 @@ export default function IndustryIntro({
     ctaTitle,
     ctaDescription,
     ctaText = "Get in Touch",
-    ctaLink = "/contact",
+    ctaLink = "/contact-us",
 }) {
     const featureSwiperRef = useRef(null);
     return (
