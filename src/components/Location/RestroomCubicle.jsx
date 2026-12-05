@@ -13,6 +13,7 @@ import ProjectCTA from "../LocationComponents/Locations/ProjectCTA";
 import FAQSection from "../LocationComponents/Locations/FAQSection";
 
 import { FaCheckCircle, FaMapMarkerAlt } from "react-icons/fa";
+import Partners from "../home/Partners";
 
 export default function RestroomCubicle({ city = "Delhi" }) {
 
@@ -613,15 +614,7 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 ctaLink="/contact"
             />
 
-            {/* INDUSTRIES SECTION */}
-            <IndustryApplications
-                eyebrow="INDUSTRIES WE SERVE"
-                title="Restroom Cubicle Solutions"
-                highlight="for Different Industries"
-                description="Different commercial establishments have different restroom requirements. Factors such as visitor movement, available space, hygiene, privacy and maintenance influence the selection of an appropriate restroom cubicle system."
-                subDescription="Cubiloo Cubicles offers customized restroom solutions for a wide range of commercial and institutional applications."
-                industries={restroomIndustries}
-            />
+            <Partners />
 
             {/* PRODUCTS SECTION */}
             <ProductSystems
@@ -634,6 +627,16 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 whatsappNumber="917837830803"
             />
 
+            {/* INDUSTRIES SECTION */}
+            <IndustryApplications
+                eyebrow="INDUSTRIES WE SERVE"
+                title="Restroom Cubicle Solutions"
+                highlight="for Different Industries"
+                description="Different commercial establishments have different restroom requirements. Factors such as visitor movement, available space, hygiene, privacy and maintenance influence the selection of an appropriate restroom cubicle system."
+                subDescription="Cubiloo Cubicles offers customized restroom solutions for a wide range of commercial and institutional applications."
+                industries={restroomIndustries}
+            />
+
             {/* BENEFITS SECTION */}
             <CubicleBenefits
                 eyebrow="DESIGNED FOR PERFORMANCE"
@@ -642,58 +645,6 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 description="A well-designed restroom cubicle system improves the overall functionality and user experience of commercial washrooms."
                 benefits={restroomBenefits}
             />
-
-            {/* CUSTOMIZATION SECTION */}
-            {/* <IndustryIntro
-                eyebrow="TAILORED TO YOUR SPACE"
-
-                title="Customized Restroom"
-
-                highlight="Cubicle Designs"
-
-                image="/industry/hotel.webp"
-
-                imageAlt={`Customized restroom cubicle designs in ${city}`}
-
-                imageLabel="CUSTOMIZED SOLUTIONS"
-
-                imageTitle="Designed Around Your Requirements"
-
-                paragraphs={[
-                    "Every commercial restroom has unique architectural and functional requirements. A suitable cubicle system should be planned according to available dimensions, user capacity, desired layout and material preferences.",
-
-                    "Cubiloo Cubicles provides customized restroom cubicle solutions based on project specifications.",
-
-                    "We work with architects, interior designers, builders, contractors and facility management professionals to understand project requirements and provide suitable restroom solutions.",
-                ]}
-
-                featuresTitle="Customization Options"
-
-                features={customizationOptions.map((option, index) => ({
-                    id: index + 1,
-                    icon: [
-                        "customization",
-                        "material",
-                        "design",
-                        "durability",
-                        "hardware",
-                        "design",
-                        "installation",
-                        "customization",
-                        "design",
-                        "support",
-                    ][index],
-                    title: option,
-                }))}
-
-                ctaTitle={`Looking for Customized Restroom Cubicles in ${city}?`}
-
-                ctaDescription="Share your project specifications with our team to discuss suitable restroom cubicle designs."
-
-                ctaText="Discuss Your Project"
-
-                ctaLink="/contact"
-            /> */}
 
             {/* WHY CHOOSE US SECTION */}
             <WhyChooseUs

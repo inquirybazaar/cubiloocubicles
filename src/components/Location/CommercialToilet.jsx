@@ -9,6 +9,7 @@ import WhyChooseUs from '../LocationComponents/Locations/WhyChooseUs';
 import ProjectExecution from '../LocationComponents/Locations/ProjectExecution';
 import ProjectCTA from '../LocationComponents/Locations/ProjectCTA';
 import FAQSection from '../LocationComponents/Locations/FAQSection';
+import Partners from '../home/Partners';
 
 export default function CommercialToilet({ city }) {
     const commercialIndustries = [
@@ -567,14 +568,7 @@ export default function CommercialToilet({ city }) {
                 ctaLink="/contact"
             />
 
-            <IndustryApplications
-                eyebrow="INDUSTRIES WE SERVE"
-                title="Commercial Toilet Cubicle Solutions"
-                highlight="for Different Industries"
-                description="Every commercial establishment has different restroom requirements. Factors such as visitor movement, available space, privacy, hygiene and maintenance play an important role in selecting the right commercial toilet cubicle system."
-                subDescription="Cubiloo Cubicles offers restroom solutions for different industries and commercial applications."
-                industries={commercialIndustries}
-            />
+            <Partners />
 
             <ProductSystems
                 eyebrow="OUR PRODUCT COLLECTION"
@@ -584,6 +578,15 @@ export default function CommercialToilet({ city }) {
                 subDescription="Our product collection includes multiple configurations to suit different restroom layouts and applications."
                 products={commercialProducts}
                 whatsappNumber="917837830803"
+            />
+
+            <IndustryApplications
+                eyebrow="INDUSTRIES WE SERVE"
+                title="Commercial Toilet Cubicle Solutions"
+                highlight="for Different Industries"
+                description="Every commercial establishment has different restroom requirements. Factors such as visitor movement, available space, privacy, hygiene and maintenance play an important role in selecting the right commercial toilet cubicle system."
+                subDescription="Cubiloo Cubicles offers restroom solutions for different industries and commercial applications."
+                industries={commercialIndustries}
             />
 
             <CubicleBenefits
