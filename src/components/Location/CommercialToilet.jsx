@@ -174,7 +174,7 @@ export default function CommercialToilet({ city }) {
             id: 7,
             title: "CUBILOO Cubi Doorz",
             category: "Door Solutions",
-            image: "/products/cubic-doorz.webp",
+            image: "/products/cubic-doorz2.webp",
             imageAlt: "Cubiloo Cubi Doorz restroom partition door solution",
             href: "/products/cubic-doorz",
             paragraphs: [
@@ -196,7 +196,7 @@ export default function CommercialToilet({ city }) {
             id: 9,
             title: "Urinal Modesty Panels",
             category: "Partition Solutions",
-            image: "/products/urinal-modesty-panels.webp",
+            image: "/Commercial Urinal Partitions.webp",
             imageAlt: "Urinal modesty panels for commercial restroom privacy",
             href: "/products/urinal-modesty-panels",
             paragraphs: [
@@ -461,6 +461,18 @@ export default function CommercialToilet({ city }) {
                 bottomRight="ENGINEERED TO LAST"
             />
 
+            <ProductSystems
+                eyebrow="OUR PRODUCT COLLECTION"
+                title="Explore Our Commercial"
+                highlight="Toilet Cubicle Systems"
+                description="Cubiloo Cubicles offers a range of toilet cubicle systems designed for different commercial environments, performance requirements and project budgets."
+                subDescription="Our product collection includes multiple configurations to suit different restroom layouts and applications."
+                products={commercialProducts}
+                whatsappNumber="917837830803"
+            />
+
+            <Partners />
+
             <IndustryIntro
                 eyebrow="Cubiloo Cubicles — Commercial Solutions"
 
@@ -566,18 +578,6 @@ export default function CommercialToilet({ city }) {
                 ctaText="Get in Touch"
 
                 ctaLink="/contact-us"
-            />
-
-            <Partners />
-
-            <ProductSystems
-                eyebrow="OUR PRODUCT COLLECTION"
-                title="Explore Our Commercial"
-                highlight="Toilet Cubicle Systems"
-                description="Cubiloo Cubicles offers a range of toilet cubicle systems designed for different commercial environments, performance requirements and project budgets."
-                subDescription="Our product collection includes multiple configurations to suit different restroom layouts and applications."
-                products={commercialProducts}
-                whatsappNumber="917837830803"
             />
 
             <IndustryApplications

@@ -2,14 +2,20 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, PanelsTopLeft, Layers3 } from "lucide-react";
+import {
+  PanelsTopLeft,
+  Layers3,
+  Building2,
+  DoorOpen,
+  ArrowUpRight,
+} from "lucide-react";
 
 const supplyItems = [
   {
     id: "01",
     title: "Toilet Cubicles Supply",
     description:
-      "Durable, functional and aesthetic cubicle solutions for commercial restrooms.",
+      "Premium-quality toilet cubicles designed for durability, privacy and modern restroom aesthetics in commercial spaces.",
     icon: PanelsTopLeft,
     href: "/toilet-cubicles-manufacturers-in-delhi",
   },
@@ -17,9 +23,25 @@ const supplyItems = [
     id: "02",
     title: "Toilet Partitions Supply",
     description:
-      "Robust and privacy-focused toilet partition systems for offices, malls, hotels and institutions.",
+      "Strong and long-lasting toilet partition systems offering excellent privacy and functionality for offices, malls and public restrooms.",
     icon: Layers3,
     href: "/toilet-partitions-manufacturer-in-delhi",
+  },
+  {
+    id: "03",
+    title: "Commercial Toilet Cubicle",
+    description:
+      "Space-efficient commercial toilet cubicles engineered for high-traffic environments such as hotels, offices, hospitals and shopping malls.",
+    icon: Building2,
+    href: "/commercial-toilet-cubicle-in-delhi",
+  },
+  {
+    id: "04",
+    title: "Restroom Cubicle",
+    description:
+      "Modern restroom cubicle solutions combining stylish designs, superior privacy and easy maintenance for commercial and institutional facilities.",
+    icon: DoorOpen,
+    href: "/restroom-cubicle-in-delhi",
   },
 ];
 
@@ -80,7 +102,7 @@ export default function SupplyNetwork() {
                   ease: "easeOut",
                 }}
                 whileHover={{ y: -6 }}
-                className="group relative flex md:min-h-[220px] flex-col justify-between overflow-hidden rounded-[28px] border border-[#A9B000] bg-white/30 p-3 transition-all duration-500 hover:border-[#829000] hover:bg-white/70 hover:shadow-[0_18px_45px_rgba(80,85,20,0.09)] md:p-5"
+                className="group relative flex md:min-h-[200px] flex-col justify-between overflow-hidden rounded-[28px] border border-[#A9B000] bg-white/30 p-3 transition-all duration-500 hover:border-[#829000] hover:bg-white/70 hover:shadow-[0_18px_45px_rgba(80,85,20,0.09)] md:p-5"
               >
                 {/* Top Content */}
                 <div className="flex items-center gap-2 md:gap-4">
@@ -106,7 +128,7 @@ export default function SupplyNetwork() {
                       {item.title}
                     </h3>
 
-                    <p className="mt-1 max-w-[440px] text-xs leading-relaxed text-[#535963] md:text-base ">
+                    <p className="mt-1 max-w-[600px] text-xs leading-relaxed text-[#535963] md:text-base ">
                       {item.description}
                     </p>
                   </div>

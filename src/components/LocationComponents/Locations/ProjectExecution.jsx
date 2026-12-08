@@ -4,7 +4,7 @@
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { A11y, Keyboard } from "swiper/modules";
+import { A11y, Autoplay, Keyboard } from "swiper/modules";
 
 import {
     FaClipboardList,
@@ -127,11 +127,15 @@ export default function ProjectExecution({
                         transition={{ duration: 0.8 }}
                     >
                         <Swiper
-                            modules={[A11y, Keyboard]}
+                            modules={[A11y, Keyboard, Autoplay]}
                             onSwiper={(swiper) => {
                                 swiperRef.current = swiper;
                                 updateSwiper(swiper);
                             }}
+                            autoplay={{
+                                delay: 4000,
+                            }}
+                            loop
                             onSlideChange={updateSwiper}
                             onResize={updateSwiper}
                             onUpdate={updateSwiper}

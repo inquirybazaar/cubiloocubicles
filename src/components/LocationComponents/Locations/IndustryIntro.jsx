@@ -21,6 +21,7 @@ import {
     HardHat,
     Headset,
 } from "lucide-react";
+import { Autoplay } from "swiper/modules";
 
 const iconMap = {
     design: LayoutGrid,
@@ -137,7 +138,7 @@ export default function IndustryIntro({
                                 <motion.p
                                     key={index}
                                     variants={fadeUp}
-                                    className="text-white/65 text-sm sm:text-base leading-[1.2]"
+                                    className="text-white/65 text-sm sm:text-base leading-[1.6]"
                                 >
                                     {paragraph}
                                 </motion.p>
@@ -293,10 +294,15 @@ export default function IndustryIntro({
 
                         {/* Features Swiper */}
                         <Swiper
+                            modules={[Autoplay]}
                             onSwiper={(swiper) => {
                                 featureSwiperRef.current = swiper;
                             }}
                             slidesPerView={2}
+                            autoplay={{
+                                delay: 4000,
+                            }}
+                            loop
                             spaceBetween={10}
                             speed={700}
                             grabCursor={true}

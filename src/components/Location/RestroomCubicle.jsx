@@ -189,7 +189,7 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             id: 8,
             title: "Urinal Modesty Panels",
             category: "Partition Solutions",
-            image: "/products/urinal-modesty-panels.webp",
+            image: "/Commercial Urinal Partitions.webp",
             imageAlt: "Cubiloo urinal modesty panels",
             href: "/products/urinal-modesty-panels",
             paragraphs: [
@@ -436,6 +436,19 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 bottomRight="ENGINEERED TO LAST"
             />
 
+            {/* PRODUCTS SECTION */}
+            <ProductSystems
+                eyebrow="OUR PRODUCT COLLECTION"
+                title="Types of"
+                highlight="Restroom Cubicle Systems"
+                description="Selecting the right restroom cubicle system depends on the application, material preferences, structural requirements and expected usage."
+                subDescription="Cubiloo Cubicles offers different product series to accommodate varied commercial and institutional projects."
+                products={restroomProducts}
+                whatsappNumber="917837830803"
+            />
+
+            <Partners />
+
             {/* INTRODUCTION SECTION */}
             <IndustryIntro
                 eyebrow="Cubiloo Cubicles — Restroom Solutions"
@@ -544,19 +557,6 @@ export default function RestroomCubicle({ city = "Delhi" }) {
                 ctaText="Get in Touch"
 
                 ctaLink="/contact-us"
-            />
-
-            <Partners />
-
-            {/* PRODUCTS SECTION */}
-            <ProductSystems
-                eyebrow="OUR PRODUCT COLLECTION"
-                title="Types of"
-                highlight="Restroom Cubicle Systems"
-                description="Selecting the right restroom cubicle system depends on the application, material preferences, structural requirements and expected usage."
-                subDescription="Cubiloo Cubicles offers different product series to accommodate varied commercial and institutional projects."
-                products={restroomProducts}
-                whatsappNumber="917837830803"
             />
 
             {/* INDUSTRIES SECTION */}
