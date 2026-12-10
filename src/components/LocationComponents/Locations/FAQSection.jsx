@@ -13,6 +13,7 @@ import {
     FaQuestionCircle,
     FaHeadset,
 } from "react-icons/fa";
+import { handleWhatsappClick } from "@/libs/track";
 
 export default function FAQSection({
     eyebrow = "FREQUENTLY ASKED QUESTIONS",
@@ -164,7 +165,7 @@ export default function FAQSection({
                                     </Link>
 
                                     {/* WhatsApp Button */}
-                                    <a
+                                    <a onClick={() => handleWhatsappClick({ source: "Website", })}
                                         href={whatsappLink}
                                         target="_blank"
                                         rel="noopener noreferrer"

@@ -8,6 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { AnimatePresence, motion } from "framer-motion";
 import { FiActivity, FiArrowUpRight, FiBookOpen, FiBriefcase, FiChevronLeft, FiChevronRight, FiCoffee, FiHome, FiMapPin, FiSettings, FiShield, FiShoppingBag, FiStar, FiTruck } from "react-icons/fi";
 import { BsFillAirplaneEnginesFill } from "react-icons/bs";
+import { handleCallClick } from "@/libs/track";
 
 
 gsap.registerPlugin(ScrollTrigger);
@@ -315,7 +316,7 @@ export default function IndustriesWeServe() {
                   className="absolute inset-0 h-full"
                 >
                   <Image
-                  unoptimized
+                    unoptimized
                     src={current.project.image}
                     alt={`${current.project.name} - ${current.project.location}`}
                     fill
@@ -453,8 +454,8 @@ export default function IndustriesWeServe() {
 
                   {/* CTA */}
                   <div className="">
-                    <Link
-                     href="tel:+919797977832"
+                    <a onClick={() => handleCallClick({ source: "Website", })}
+                      href="tel:+919797977832"
                       className="group inline-flex min-h-12 items-center justify-between gap-8 bg-[#dddf00] px-5 text-[10px] font-bold uppercase tracking-[0.13em] text-[#101820] transition hover:bg-white sm:text-xs"
                     >
                       Contact Now
@@ -462,7 +463,7 @@ export default function IndustriesWeServe() {
                         size={17}
                         className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                       />
-                    </Link>
+                    </a>
                   </div>
                 </motion.div>
               </AnimatePresence>

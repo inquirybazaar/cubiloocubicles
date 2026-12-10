@@ -9,6 +9,7 @@ import { ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { navabarProducts } from "@/data";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 // import { allProducts } from "@/data";
 
 
@@ -119,7 +120,7 @@ export default function Categories() {
         </div>
 
         {/* CATEGORY FILTERS */}
-        
+
 
         {/* PRODUCT GRID */}
         <motion.div
@@ -161,7 +162,7 @@ export default function Categories() {
                   <div className="relative aspect-[1.27/1] overflow-hidden rounded-[13px] border border-[#ECECEC] bg-[#F4F4F4]">
                     {product.image ? (
                       <Image
-                      unoptimized
+                        unoptimized
                         src={product.image}
                         alt={`${product.label} Toilet Cubicle`}
                         fill
@@ -204,6 +205,60 @@ export default function Categories() {
                 </Link>
               </motion.div>
             ))}
+
+            {/* EXPLORE & CONTACT CARD */}
+            <motion.div
+              layout
+              initial={{ opacity: 0, y: 35 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="min-w-0 col-span-2"
+            >
+              <div className="relative flex flex-col justify-between overflow-hidden rounded-[13px] bg-[#101010] p-7 sm:p-8">
+
+                <div className="absolute -right-12 -top-12 h-52 w-52 rounded-full bg-[#dddf00]/20 blur-3xl" />
+
+                <div className="relative z-10 text-center">
+                  <span className="rounded-full bg-[#dddf00] px-4 py-2 text-[10px] font-bold tracking-widest text-black">
+                    LET'S CONNECT
+                  </span>
+
+                  <h3 className="mt-7 text-[30px] font-bold leading-tight tracking-tight text-white sm:text-[35px]">
+                    Explore More.
+                    <span className="block text-[#dddf00]">Connect With Us.</span>
+                  </h3>
+
+                  <p className="mt-3 text-[12px] leading-6 text-white/60">
+                    Discover our complete product range or connect with our team for expert assistance.
+                  </p>
+                </div>
+
+                <div className="relative z-10 mt-6 flex flex-wrap justify-center items-center gap-2">
+                  <Link
+                    href="/products"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#dddf00] px-4 py-3 text-[10px] font-bold uppercase tracking-wider text-black transition-all hover:bg-white"
+                  >
+                    All Products <ArrowUpRight size={15} />
+                  </Link>
+
+                  <a onClick={() => handleWhatsappClick({ source: "Website Navbar", })}
+                    href="https://wa.me/917837830803"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/30 px-4 py-3 text-[10px] font-bold uppercase tracking-wider text-white transition-all hover:border-[#dddf00] hover:text-[#dddf00]"
+                  >
+                    WhatsApp <ArrowUpRight size={15} />
+                  </a>
+
+                  <a onClick={() => handleCallClick({ source: "Website Navbar", })}
+                    href="tel:+919797977832"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/30 px-4 py-3 text-[10px] font-bold uppercase tracking-wider text-white transition-all hover:border-[#dddf00] hover:text-[#dddf00]"
+                  >
+                    Call Us <ArrowUpRight size={15} />
+                  </a>
+                </div>
+              </div>
+            </motion.div>
           </AnimatePresence>
         </motion.div>
 

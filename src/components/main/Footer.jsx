@@ -470,7 +470,7 @@ export default function Footer() {
                         href="/contact-us"
                         className="group flex w-fit items-center gap-4 border border-[#dddf00]/50 bg-[#dddf00] px-6 py-3.5 text-[10px] font-bold tracking-[0.2em] text-[#071720] transition-all duration-300 hover:bg-white hover:border-white"
                     >
-                       Let's Connect
+                        Let's Connect
 
                         <span className="flex h-6 w-6 items-center justify-center bg-[#071720]/10 transition-transform duration-300 group-hover:translate-x-1">
                             <FiArrowUpRight size={13} />
@@ -494,14 +494,14 @@ export default function Footer() {
                         >
                             PRIVACY POLICY
                         </a>
-                         <span className="h-3 w-px bg-white/10" />
+                        <span className="h-3 w-px bg-white/10" />
                         <a
                             href="/shipping-policy"
                             className="transition-colors hover:text-[#dddf00]"
                         >
                             SHIPPING POLICY
                         </a>
-                         <span className="h-3 w-px bg-white/10" />
+                        <span className="h-3 w-px bg-white/10" />
                         <a
                             href="/return-refund"
                             className="transition-colors hover:text-[#dddf00]"

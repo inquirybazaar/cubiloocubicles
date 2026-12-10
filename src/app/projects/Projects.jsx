@@ -4,6 +4,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import React, { useEffect, useRef, useState } from 'react'
 import { FiArrowUpRight, FiMapPin, FiX } from 'react-icons/fi'
+import { handleCallClick } from '@/libs/track'
 
 const projects = [
     { image: '/projects/1.webp', name: 'Duro Pro Cubicles', location: 'Heritage Global School , Noida' },
@@ -15,7 +16,7 @@ const projects = [
     { image: '/projects/7.webp', name: 'Kiddiez Cubicles', location: 'Advant Navis Park , Noida' },
     { image: '/projects/8.webp', name: 'Kiddiez Cubicles', location: 'Wipro , Gurugram' },
     { image: '/projects/9.webp', name: 'Kiddiez Cubicles', location: 'Global Business Park , gurgaon' },
-   
+
 ]
 
 export default function Projects() {
@@ -78,8 +79,8 @@ export default function Projects() {
                                 <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                             </Link>
 
-                            <a
-                               href="tel:+919797977832"
+                            <a onClick={() => handleCallClick({ source: "Website", })}
+                                href="tel:+919797977832"
                                 className="group inline-flex items-center gap-3 border border-white/40 bg-[#071720] px-6 py-4 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-[#071720]"
                             >
                                 Talk to Our Team
@@ -133,8 +134,8 @@ export default function Projects() {
                                     </div>
                                     <div className="flex items-center justify-between gap-3 px-5 py-4 sm:px-6">
                                         <span className="flex items-center gap-2 text-sm font-semibold text-[#252329] sm:text-base">
-                                                <FiMapPin aria-hidden="true" className="shrink-0 text-[#8f9e00]" size={15} />
-                                                {project.location}
+                                            <FiMapPin aria-hidden="true" className="shrink-0 text-[#8f9e00]" size={15} />
+                                            {project.location}
                                         </span>
                                         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f5f3ed] text-[#8f9e00] transition-colors group-hover:bg-[#dddf00] group-hover:text-[#252329]">
                                             <FiArrowUpRight aria-hidden="true" size={16} />

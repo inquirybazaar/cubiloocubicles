@@ -18,6 +18,7 @@ import {
     FiClock,
 } from "react-icons/fi";
 import { Mail, PhoneCall } from "lucide-react";
+import { handleCallClick } from "@/libs/track";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -287,7 +288,7 @@ export default function ContactPage() {
                                 <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                             </Link>
 
-                            <a
+                            <a onClick={() => handleCallClick({ source: "Website Navbar", })}
                                 href="tel:+919797977832"
                                 className="group inline-flex items-center gap-3 border border-white/40 bg-[#071720] px-6 py-4 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-[#071720]"
                             >
@@ -391,13 +392,13 @@ export default function ContactPage() {
                                             Call
                                         </p>
 
-                                        <a
+                                        <a onClick={() => handleCallClick({ source: "Website Navbar", })}
                                             href="tel:+919797977832"
                                             className="mt-1 block text-[15px] font-medium transition-colors hover:text-[#738000] hover:underline"
                                         >
                                             +91 97979 77832
                                         </a>
-                                        <a
+                                        <a onClick={() => handleCallClick({ source: "Website Navbar", })}
                                             href="tel:+917837830803"
                                             className="mt-1 block text-[15px] font-medium transition-colors hover:text-[#738000] hover:underline"
                                         >
@@ -519,19 +520,19 @@ export default function ContactPage() {
                                             PHONE NUMBER *
                                         </label>
 
-                                      <input
-    id="phone"
-    type="tel"
-    inputMode="numeric"
-    pattern="[0-9]*"
-    value={phone}
-    maxLength={10}
-    minLength={10}
-    onChange={(e) =>
-        setPhone(e.target.value.replace(/\D/g, ""))
-    }
-    placeholder="Enter your phone number"
-    className="
+                                        <input
+                                            id="phone"
+                                            type="tel"
+                                            inputMode="numeric"
+                                            pattern="[0-9]*"
+                                            value={phone}
+                                            maxLength={10}
+                                            minLength={10}
+                                            onChange={(e) =>
+                                                setPhone(e.target.value.replace(/\D/g, ""))
+                                            }
+                                            placeholder="Enter your phone number"
+                                            className="
         h-12
         w-full
         border
@@ -545,7 +546,7 @@ export default function ContactPage() {
         focus:border-[#dddf00]
         focus:bg-white
     "
-/>
+                                        />
                                     </div>
 
                                     {/* Product */}

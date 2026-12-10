@@ -17,6 +17,7 @@ import {
 } from "react-icons/fa";
 
 import "swiper/css";
+import { handleWhatsappClick } from "@/libs/track";
 
 export default function ProductSystems({
     eyebrow = "OUR PRODUCT COLLECTION",
@@ -268,7 +269,7 @@ export default function ProductSystems({
                                                 </Link>
 
                                                 {/* WhatsApp Button */}
-                                                <a
+                                                <a onClick={() => handleWhatsappClick({ source: "Website", })}
                                                     href={getWhatsappLink(product.title)}
                                                     target="_blank"
                                                     rel="noopener noreferrer"

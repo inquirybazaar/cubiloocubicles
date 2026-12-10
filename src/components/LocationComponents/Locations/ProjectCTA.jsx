@@ -12,6 +12,7 @@ import {
     FaPhoneAlt,
     FaArrowRight,
 } from "react-icons/fa";
+import { handleCallClick } from "@/libs/track";
 
 const SOCIAL_LINKS = [
     {
@@ -107,7 +108,7 @@ export default function ProjectCTA({
                             </Link>
 
                             {/* Call Button */}
-                            <a
+                            <a onClick={() => handleCallClick({ source: "Website", })}
                                 href={`tel:${phoneNumber}`}
                                 className="flex-1 inline-flex items-center
                 justify-center gap-3 px-5 py-4

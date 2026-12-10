@@ -18,6 +18,7 @@ import {
 
 import { allProducts } from "@/data";
 import { FiArrowUpRight } from "react-icons/fi";
+import { handleCallClick } from "@/libs/track";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -181,7 +182,7 @@ export default function Products({ searchQuery = "" }) {
                 <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
 
-              <a
+              <a onClick={() => handleCallClick({ source: "Website Navbar", })}
                 href="tel:+919797977832"
                 className="group inline-flex items-center gap-3 border border-white/40 bg-[#071720] px-6 py-4 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-[#071720]"
               >

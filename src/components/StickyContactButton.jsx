@@ -1,6 +1,7 @@
 
 "use client";
 
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FaWhatsapp } from "react-icons/fa";
@@ -30,7 +31,7 @@ export default function StickyContactButton() {
         </span>
       </a>
 
-      <Link
+      <a onClick={() => handleCallClick({ source: "Website", })}
         href="tel:+919797977832"
         aria-label="Call us"
         className={buttonStyle}
@@ -39,9 +40,9 @@ export default function StickyContactButton() {
         <span className="hidden whitespace-nowrap text-sm font-semibold group-hover:block">
           Call us
         </span>
-      </Link>
+      </a>
 
-      <Link
+      <a onClick={() => handleWhatsappClick({ source: "Website", })}
         href="https://wa.me/917837830803"
         target="_blank"
         rel="noopener noreferrer"
@@ -52,7 +53,7 @@ export default function StickyContactButton() {
         <span className="hidden whitespace-nowrap text-sm font-semibold group-hover:block">
           WhatsApp
         </span>
-      </Link>
+      </a>
 
     </div>
   );

@@ -4,6 +4,7 @@
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Plus } from "lucide-react";
+import { handleCallClick } from "@/libs/track";
 
 export default function FAQSection({ city  }) {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -650,7 +651,7 @@ export default function FAQSection({ city  }) {
             </p>
           </div>
 
-          <a
+          <a onClick={() => handleCallClick({ source: "Website", })}
             href="tel:+919797977832"
             className="group flex w-fit items-center gap-3 bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] px-5 py-3 text-[9px] font-bold tracking-[0.18em] text-[#071720] transition-all duration-300 hover:brightness-95"
           >

@@ -10,6 +10,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { navabarProducts } from "@/data";
+import { handleWhatsappClick } from "@/libs/track";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -158,7 +159,7 @@ export default function Products() {
                   </Link>
 
                   <div className="mx-2 mb-2 border-t border-[#071720]/8 pt-2">
-                    <Link
+                    <a onClick={() => handleWhatsappClick({ source: "Website", })}
                       href={`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -173,7 +174,7 @@ export default function Products() {
                         size={14}
                         className="transition-transform duration-300 group-hover/whatsapp:-translate-y-0.5 group-hover/whatsapp:translate-x-0.5"
                       />
-                    </Link>
+                    </a>
                   </div>
                 </motion.article>
               );

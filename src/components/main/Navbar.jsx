@@ -21,6 +21,7 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 import { navabarProducts } from "@/data";
+import { handleWhatsappClick } from "@/libs/track";
 
 const GRADIENT =
   "linear-gradient(90deg, #b8c900 0%, #dddf00 35%, #f0f542 65%, #a9c000 100%)";
@@ -160,10 +161,10 @@ export default function Navbar() {
 
   const searchResults = searchValue.trim()
     ? navabarProducts.filter((product) =>
-        product.label
-          .toLowerCase()
-          .includes(searchValue.trim().toLowerCase())
-      )
+      product.label
+        .toLowerCase()
+        .includes(searchValue.trim().toLowerCase())
+    )
     : [];
 
   const handleSearch = (event) => {
@@ -249,7 +250,7 @@ export default function Navbar() {
                 onMouseLeave={() => setProductsOpen(false)}
               >
                 <Link
-                href="/products"
+                  href="/products"
                   type="button"
                   aria-expanded={productsOpen}
                   aria-haspopup="true"
@@ -838,7 +839,7 @@ function MobileNavLink({
 
 function SocialIcon({ href, label, icon: Icon }) {
   return (
-    <motion.a
+    <motion.a onClick={() => handleWhatsappClick({ source: "Website", })}
       href={href}
       target="_blank"
       rel="noopener noreferrer"

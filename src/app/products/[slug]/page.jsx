@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import { allProducts, navabarProducts } from "@/data";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 /* =========================================================
    CONFIG
@@ -245,7 +246,7 @@ export default async function ProductPage({ params }) {
 
 
                                 {/* WhatsApp */}
-                                <a
+                                <a onClick={() => handleWhatsappClick({ source: "Website", })}
                                     href={whatsappUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
@@ -258,7 +259,7 @@ export default async function ProductPage({ params }) {
 
 
                                 {/* Call */}
-                                <a
+                                <a onClick={() => handleCallClick({ source: "Website", })}
                                     href={`tel:${PHONE_NUMBER}`}
                                     className="inline-flex min-h-[52px] items-center justify-center gap-3 border border-[#071720]/20 bg-transparent px-6 text-xs font-bold tracking-[0.12em] text-[#071720] transition duration-300 hover:border-[#071720] hover:bg-[#071720] hover:text-white"
                                 >
@@ -278,7 +279,7 @@ export default async function ProductPage({ params }) {
                             <div className="relative aspect-[4/3] overflow-hidden bg-white">
 
                                 <Image
-                                unoptimized
+                                    unoptimized
                                     src={product.image}
                                     alt={`${product.name} Toilet Cubicle`}
                                     fill
@@ -504,16 +505,16 @@ export default async function ProductPage({ params }) {
                                     <div className="relative ">
 
                                         <Image
-                                        unoptimized
+                                            unoptimized
                                             src={product.hardwareImg}
                                             alt={`${product.name} Hardware`}
-                                       width={100}
+                                            width={100}
                                             height={100}
-                                            
+
                                             className="object-cover h-full w-full transition duration-700 "
                                         />
 
-                                      
+
 
                                     </div>
 
@@ -528,12 +529,12 @@ export default async function ProductPage({ params }) {
                                     <div className="relative ">
 
                                         <Image
-                                        unoptimized
+                                            unoptimized
                                             src={product.rightImg}
                                             alt={`${product.name} Hardware detail`}
                                             width={100}
                                             height={100}
-                                            
+
                                             className="object-cover h-full w-full transition duration-700 "
                                         />
 
@@ -596,7 +597,7 @@ export default async function ProductPage({ params }) {
                         </Link>
 
 
-                        <a
+                        <a onClick={() => handleWhatsappClick({ source: "Website", })}
                             href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -607,7 +608,7 @@ export default async function ProductPage({ params }) {
                         </a>
 
 
-                        <a
+                        <a onClick={() => handleCallClick({ source: "Website", })}
                             href={`tel:${PHONE_NUMBER}`}
                             className="inline-flex min-h-[54px] items-center justify-center gap-3 border border-[#071720]/40 px-8 text-xs font-bold tracking-[0.15em] bg-[#071720] text-white transition hover:border-white hover:bg-white hover:text-[#071720]"
                         >
