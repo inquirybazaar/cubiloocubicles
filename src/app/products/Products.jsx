@@ -511,7 +511,7 @@ function ProductCard({ product, index, categoryIndex }) {
         {/* Image */}
 
         <Image
-        unoptimized
+          unoptimized
           src={product.image}
           alt={`${product.name} Toilet Cubicle`}
           fill
@@ -657,7 +657,6 @@ function ProductCard({ product, index, categoryIndex }) {
 function categoryIndexLabel(index) {
   const labels = [
     "CLASSIC RANGE",
-    "LUXE RANGE",
     "KIDS RANGE",
     "URINAL PARTITIONS",
   ];

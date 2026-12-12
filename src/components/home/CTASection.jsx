@@ -61,7 +61,7 @@ const actions = [
     {
         title: "Download Brochure",
         icon: FiDownload,
-        href: "/brochure.pdf",
+        href: "/Brochure.pdf",
         primary: false,
         download: true,
     },
@@ -664,9 +664,9 @@ export default function CTASection() {
 
     return (
         <>
-        <section
-            ref={sectionRef}
-            className="
+            <section
+                ref={sectionRef}
+                className="
                 relative
                 overflow-hidden
                 bg-[#f7f4ec]
@@ -674,16 +674,16 @@ export default function CTASection() {
                 sm:py-8
                 lg:py-10
             "
-        >
-            {/* =====================================================
+            >
+                {/* =====================================================
                 BACKGROUND ARCHITECTURE
             ====================================================== */}
 
-            <div className="pointer-events-none absolute inset-0 overflow-hidden">
-                {/* diagonal architectural lines */}
+                <div className="pointer-events-none absolute inset-0 overflow-hidden">
+                    {/* diagonal architectural lines */}
 
-                <div
-                    className="
+                    <div
+                        className="
                         absolute
                         right-[5%]
                         top-[-15%]
@@ -692,10 +692,10 @@ export default function CTASection() {
                         rotate-[25deg]
                         bg-[#071720]/[0.025]
                     "
-                />
+                    />
 
-                <div
-                    className="
+                    <div
+                        className="
                         absolute
                         right-[10%]
                         top-[-15%]
@@ -704,12 +704,12 @@ export default function CTASection() {
                         rotate-[25deg]
                         bg-[#071720]/[0.02]
                     "
-                />
+                    />
 
-                {/* horizontal line */}
+                    {/* horizontal line */}
 
-                <div
-                    className="
+                    <div
+                        className="
                         absolute
                         left-0
                         right-0
@@ -717,13 +717,13 @@ export default function CTASection() {
                         h-px
                         bg-[#071720]/[0.025]
                     "
-                />
+                    />
 
-                {/* architectural circle */}
+                    {/* architectural circle */}
 
-                <svg
-                    viewBox="0 0 400 400"
-                    className="
+                    <svg
+                        viewBox="0 0 400 400"
+                        className="
                         absolute
                         right-[-90px]
                         top-[-30px]
@@ -736,47 +736,47 @@ export default function CTASection() {
                         lg:h-[380px]
                         lg:w-[380px]
                     "
-                    fill="none"
-                >
-                    <circle
-                        cx="200"
-                        cy="200"
-                        r="120"
-                        stroke="#dddf00"
-                        strokeWidth="1"
-                    />
+                        fill="none"
+                    >
+                        <circle
+                            cx="200"
+                            cy="200"
+                            r="120"
+                            stroke="#dddf00"
+                            strokeWidth="1"
+                        />
 
-                    <circle
-                        cx="200"
-                        cy="200"
-                        r="160"
-                        stroke="#dddf00"
-                        strokeWidth="1"
-                        strokeDasharray="2 9"
-                    />
+                        <circle
+                            cx="200"
+                            cy="200"
+                            r="160"
+                            stroke="#dddf00"
+                            strokeWidth="1"
+                            strokeDasharray="2 9"
+                        />
 
-                    <path
-                        d="M200 25V375"
-                        stroke="#dddf00"
-                        strokeWidth="1"
-                        strokeDasharray="2 10"
-                    />
+                        <path
+                            d="M200 25V375"
+                            stroke="#dddf00"
+                            strokeWidth="1"
+                            strokeDasharray="2 10"
+                        />
 
-                    <path
-                        d="M25 200H375"
-                        stroke="#dddf00"
-                        strokeWidth="1"
-                        strokeDasharray="2 10"
-                    />
-                </svg>
-            </div>
+                        <path
+                            d="M25 200H375"
+                            stroke="#dddf00"
+                            strokeWidth="1"
+                            strokeDasharray="2 10"
+                        />
+                    </svg>
+                </div>
 
-            {/* =====================================================
+                {/* =====================================================
                 MAIN CONTAINER
             ====================================================== */}
 
-            <div
-                className="
+                <div
+                    className="
                     relative
                     z-10
                     mx-auto
@@ -785,13 +785,13 @@ export default function CTASection() {
                     sm:px-7
                     lg:px-10
                 "
-            >
-                {/* =================================================
+                >
+                    {/* =================================================
                     HEADER
                 ================================================= */}
 
-                <div
-                    className="
+                    <div
+                        className="
                         relative
                         z-20
                         grid
@@ -800,46 +800,46 @@ export default function CTASection() {
                         lg:grid-cols-[1fr_260px]
                         lg:gap-8
                     "
-                >
-                    {/* =================================================
+                    >
+                        {/* =================================================
                         LEFT CONTENT
                     ================================================= */}
 
-                    <div>
-                        <div
-                            className="
+                        <div>
+                            <div
+                                className="
                                 cta-eyebrow
                                 flex
                                 items-center
                                 gap-3 mb-2
                             "
-                        >
-                            <span className="h-[2px] w-8 bg-[#dddf00]" />
+                            >
+                                <span className="h-[2px] w-8 bg-[#dddf00]" />
 
-                            <span
-                                className="
+                                <span
+                                    className="
                                     text-[7px]
                                     font-semibold
                                     tracking-[0.30em]
                                     text-[#dddf00]
                                     sm:text-[10px]
                                 "
-                            >
-                                PREMIUM TOILET CUBICLE SOLUTIONS
-                            </span>
-                        </div>
+                                >
+                                    PREMIUM TOILET CUBICLE SOLUTIONS
+                                </span>
+                            </div>
 
-                        <h2 className="max-w-[700px] text-[38px] font-medium leading-[1.05] tracking-[-0.04em] text-[#071720] sm:text-[48px] lg:text-[62px]">
-                            Stylish. Durable.
-                            <br />
+                            <h2 className="max-w-[700px] text-[38px] font-medium leading-[1.05] tracking-[-0.04em] text-[#071720] sm:text-[48px] lg:text-[62px]">
+                                Stylish. Durable.
+                                <br />
 
-                            <span className="bg-[linear-gradient(90deg,#b8c900_0%,#a9c000_100%)] md:bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-transparent">
-                                Built for Every Space.
-                            </span>
-                        </h2>
+                                <span className="bg-[linear-gradient(90deg,#b8c900_0%,#a9c000_100%)] md:bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-transparent">
+                                    Built for Every Space.
+                                </span>
+                            </h2>
 
-                        <p
-                            className="
+                            <p
+                                className="
                                 cta-description
                                 mt-3
                                 max-w-[430px]
@@ -849,19 +849,19 @@ export default function CTASection() {
                                 sm:text-[11px]
                                 lg:text-[12px]
                             "
-                        >
-                            Modern designs, premium materials and
-                            precision installation for commercial,
-                            institutional and high-traffic environments.
-                        </p>
-                    </div>
+                            >
+                                Modern designs, premium materials and
+                                precision installation for commercial,
+                                institutional and high-traffic environments.
+                            </p>
+                        </div>
 
-                    {/* =================================================
+                        {/* =================================================
                         FEATURES
                     ================================================= */}
 
-                    <div
-                        className="
+                        <div
+                            className="
                             relative
                             z-30
                             flex
@@ -872,22 +872,22 @@ export default function CTASection() {
                             lg:flex-col
                             lg:gap-3
                         "
-                    >
-                        {features.map((feature) => {
-                            const Icon = feature.icon;
+                        >
+                            {features.map((feature) => {
+                                const Icon = feature.icon;
 
-                            return (
-                                <div
-                                    key={feature.title}
-                                    className="
+                                return (
+                                    <div
+                                        key={feature.title}
+                                        className="
                                         feature-item
                                         flex
                                         items-center
                                         gap-3
                                     "
-                                >
-                                    <div
-                                        className="
+                                    >
+                                        <div
+                                            className="
                                             flex
                                             h-9
                                             w-9
@@ -899,28 +899,28 @@ export default function CTASection() {
                                             border-[#dddf00]
                                             text-[#071720]
                                         "
-                                    >
-                                        <Icon
-                                            size={15}
-                                            strokeWidth={1.7}
-                                        />
-                                    </div>
+                                        >
+                                            <Icon
+                                                size={15}
+                                                strokeWidth={1.7}
+                                            />
+                                        </div>
 
-                                    <div>
-                                        <p
-                                            className="
+                                        <div>
+                                            <p
+                                                className="
                                                 text-[7px]
                                                 font-semibold
                                                 leading-tight
                                                 tracking-[0.24em]
                                                 text-[#071720]
                                             "
-                                        >
-                                            {feature.title}
-                                        </p>
+                                            >
+                                                {feature.title}
+                                            </p>
 
-                                        <p
-                                            className="
+                                            <p
+                                                className="
                                                 mt-0.5
                                                 text-[7px]
                                                 font-semibold
@@ -928,22 +928,22 @@ export default function CTASection() {
                                                 tracking-[0.24em]
                                                 text-[#071720]
                                             "
-                                        >
-                                            {feature.subtitle}
-                                        </p>
+                                            >
+                                                {feature.subtitle}
+                                            </p>
+                                        </div>
                                     </div>
-                                </div>
-                            );
-                        })}
+                                );
+                            })}
+                        </div>
                     </div>
-                </div>
 
-                {/* =================================================
+                    {/* =================================================
                     PRODUCT AREA
                 ================================================= */}
 
-                <div
-                    className="
+                    <div
+                        className="
                         relative
                         mt-0
                         h-[170px]
@@ -953,16 +953,16 @@ export default function CTASection() {
                         lg:h-[315px]
                         xl:h-[340px]
                     "
-                >
-                    {/* =================================================
+                    >
+                        {/* =================================================
                         LEFT MINI ARCHITECTURAL DRAWING
                     ================================================= */}
 
-                    <svg
-                        ref={svgRef}
-                        viewBox="0 0 300 300"
-                        fill="none"
-                        className="
+                        <svg
+                            ref={svgRef}
+                            viewBox="0 0 300 300"
+                            fill="none"
+                            className="
                             absolute
                             bottom-[-5px]
                             left-[-35px]
@@ -973,79 +973,79 @@ export default function CTASection() {
                             opacity-[0.10]
                             lg:block
                         "
-                    >
-                        <path
-                            d="M15 260V105L150 48L285 105V260"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
+                        >
+                            <path
+                                d="M15 260V105L150 48L285 105V260"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M42 260V120L92 101V260"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M42 260V120L92 101V260"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M92 260V101L150 82V260"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M92 260V101L150 82V260"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M150 260V82L208 101V260"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M150 260V82L208 101V260"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M208 260V101L258 120V260"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M208 260V101L258 120V260"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M48 128L86 113V235H48V128Z"
-                            stroke="#dddf00"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M48 128L86 113V235H48V128Z"
+                                stroke="#dddf00"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M155 91L201 106V235H155V91Z"
-                            stroke="#dddf00"
-                            strokeWidth="1"
-                        />
+                            <path
+                                d="M155 91L201 106V235H155V91Z"
+                                stroke="#dddf00"
+                                strokeWidth="1"
+                            />
 
-                        <circle
-                            cx="79"
-                            cy="175"
-                            r="3"
-                            stroke="#dddf00"
-                            strokeWidth="1"
-                        />
+                            <circle
+                                cx="79"
+                                cy="175"
+                                r="3"
+                                stroke="#dddf00"
+                                strokeWidth="1"
+                            />
 
-                        <circle
-                            cx="194"
-                            cy="178"
-                            r="3"
-                            stroke="#dddf00"
-                            strokeWidth="1"
-                        />
+                            <circle
+                                cx="194"
+                                cy="178"
+                                r="3"
+                                stroke="#dddf00"
+                                strokeWidth="1"
+                            />
 
-                        <path
-                            d="M15 260H285"
-                            stroke="#071720"
-                            strokeWidth="1"
-                        />
-                    </svg>
+                            <path
+                                d="M15 260H285"
+                                stroke="#071720"
+                                strokeWidth="1"
+                            />
+                        </svg>
 
-                    {/* =================================================
+                        {/* =================================================
                         PRODUCT
                     ================================================= */}
 
-                    <div
-                        ref={productRef}
-                        className="
+                        <div
+                            ref={productRef}
+                            className="
                             product-image
                             absolute
                             sm:bottom-[-3px]
@@ -1058,55 +1058,55 @@ export default function CTASection() {
                             lg:w-[86%]
                             xl:w-[60%]
                         "
-                    >
-                        <CubicleIllustration />
+                        >
+                            <CubicleIllustration />
+                        </div>
                     </div>
-                </div>
 
-                {/* =================================================
+                    {/* =================================================
                     CTA ACTION AREA
                 ================================================= */}
 
-                <div
-                    className="
+                    <div
+                        className="
                         relative
                         z-40
                         mt-1
                         sm:mt-2
                         lg:mt-0
                     "
-                >
-                    <div
-                        className="
+                    >
+                        <div
+                            className="
                             grid
                             items-center
                             gap-5
                             lg:grid-cols-[220px_1fr]
                             lg:gap-6
                         "
-                    >
-                        {/* =================================================
+                        >
+                            {/* =================================================
                             GET STARTED
                         ================================================= */}
 
-                        <div>
-                            <div className="flex items-center gap-2">
-                                <span className="h-[2px] w-7 bg-[#dddf00]" />
+                            <div>
+                                <div className="flex items-center gap-2">
+                                    <span className="h-[2px] w-7 bg-[#dddf00]" />
 
-                                <span
-                                    className="
+                                    <span
+                                        className="
                                         text-[9px]
                                         font-semibold
                                         tracking-[0.27em]
                                         text-[#dddf00]
                                     "
-                                >
-                                    TAKE THE NEXT STEP
-                                </span>
-                            </div>
+                                    >
+                                        TAKE THE NEXT STEP
+                                    </span>
+                                </div>
 
-                            <h3
-                                className="
+                                <h3
+                                    className="
                                     mt-2
                                     text-[24px]
                                     font-semibold
@@ -1116,64 +1116,64 @@ export default function CTASection() {
                                     sm:text-[28px]
                                     lg:text-[30px]
                                 "
-                            >
-                                Get Started
-                                <br />
-                                Today
-                            </h3>
+                                >
+                                    Get Started
+                                    <br />
+                                    Today
+                                </h3>
 
-                            <p
-                                className="
+                                <p
+                                    className="
                                     mt-2
                                     max-w-[200px]
                                     text-[10px]
                                     leading-[1.6]
                                     text-[#071720]/90
                                 "
-                            >
-                                Choose an option below and let our
-                                team help you with your project
-                                requirements.
-                            </p>
-                        </div>
+                                >
+                                    Choose an option below and let our
+                                    team help you with your project
+                                    requirements.
+                                </p>
+                            </div>
 
-                        {/* =================================================
+                            {/* =================================================
                             ACTION BUTTONS
                         ================================================= */}
 
-                        <div
-                            className="
+                            <div
+                                className="
                                 grid
                                 grid-cols-1
                                 gap-2
                                 sm:grid-cols-3
                             "
-                        >
-                            {actions.map((action) => {
-                                const Icon = action.icon;
+                            >
+                                {actions.map((action) => {
+                                    const Icon = action.icon;
 
-                                return (
-                                    <motion.div
-                                        key={action.title}
-                                        className="cta-action"
-                                        whileHover={{
-                                            y: -3,
-                                        }}
-                                        transition={{
-                                            duration: 0.22,
-                                            ease: "easeOut",
-                                        }}
-                                    >
-                                        <Link
-                                            href={action.href}
-                                            download={action.download}
-                                            onClick={(event) => {
-                                                if (action.primary) {
-                                                    event.preventDefault();
-                                                    setIsQuoteOpen(true);
-                                                }
+                                    return (
+                                        <motion.div
+                                            key={action.title}
+                                            className="cta-action"
+                                            whileHover={{
+                                                y: -3,
                                             }}
-                                            className={`
+                                            transition={{
+                                                duration: 0.22,
+                                                ease: "easeOut",
+                                            }}
+                                        >
+                                            <Link
+                                                href={action.href}
+                                                download={action.download}
+                                                onClick={(event) => {
+                                                    if (action.primary) {
+                                                        event.preventDefault();
+                                                        setIsQuoteOpen(true);
+                                                    }
+                                                }}
+                                                className={`
                                                 group
                                                 relative
                                                 flex
@@ -1189,24 +1189,24 @@ export default function CTASection() {
                                                 sm:h-[68px]
 
                                                 ${action.primary
-                                                    ? `
+                                                        ? `
                                                             border-[#071720]
                                                             bg-[#071720]
                                                             text-white
                                                             shadow-[0_8px_20px_rgba(7,26,61,0.12)]
                                                         `
-                                                    : `
+                                                        : `
                                                             border-[#dddf00]
                                                             bg-[#f9f8f3]
                                                             text-[#071720]
                                                         `
-                                                }
+                                                    }
                                             `}
-                                        >
-                                            {/* Decorative circles */}
+                                            >
+                                                {/* Decorative circles */}
 
-                                            <span
-                                                className="
+                                                <span
+                                                    className="
                                                     absolute
                                                     left-[-20px]
                                                     top-1/2
@@ -1220,10 +1220,10 @@ export default function CTASection() {
                                                     duration-700
                                                     group-hover:scale-[1.35]
                                                 "
-                                            />
+                                                />
 
-                                            <span
-                                                className="
+                                                <span
+                                                    className="
                                                     absolute
                                                     left-[-28px]
                                                     top-1/2
@@ -1234,21 +1234,21 @@ export default function CTASection() {
                                                     border
                                                     border-[#dddf00]/15
                                                 "
-                                            />
+                                                />
 
-                                            {/* Content */}
+                                                {/* Content */}
 
-                                            <span
-                                                className="
+                                                <span
+                                                    className="
                                                     relative
                                                     z-10
                                                     flex
                                                     items-center
                                                     gap-2.5
                                                 "
-                                            >
-                                                <span
-                                                    className="
+                                                >
+                                                    <span
+                                                        className="
                                                         flex
                                                         h-9
                                                         w-9
@@ -1263,28 +1263,28 @@ export default function CTASection() {
                                                         duration-500
                                                         group-hover:rotate-3
                                                     "
-                                                >
-                                                    <Icon
-                                                        size={17}
-                                                        strokeWidth={1.7}
-                                                    />
-                                                </span>
+                                                    >
+                                                        <Icon
+                                                            size={17}
+                                                            strokeWidth={1.7}
+                                                        />
+                                                    </span>
 
-                                                <span
-                                                    className="
+                                                    <span
+                                                        className="
                                                         text-[10px]
                                                         font-semibold
                                                         sm:text-[14px]
                                                     "
-                                                >
-                                                    {action.title}
+                                                    >
+                                                        {action.title}
+                                                    </span>
                                                 </span>
-                                            </span>
 
-                                            {/* Arrow */}
+                                                {/* Arrow */}
 
-                                            <span
-                                                className="
+                                                <span
+                                                    className="
                                                     relative
                                                     z-10
                                                     text-[#dddf00]
@@ -1292,16 +1292,16 @@ export default function CTASection() {
                                                     duration-300
                                                     group-hover:translate-x-1
                                                 "
-                                            >
-                                                <FiArrowUpRight
-                                                    size={17}
-                                                />
-                                            </span>
+                                                >
+                                                    <FiArrowUpRight
+                                                        size={17}
+                                                    />
+                                                </span>
 
-                                            {/* Bottom gold line */}
+                                                {/* Bottom gold line */}
 
-                                            <span
-                                                className="
+                                                <span
+                                                    className="
                                                     absolute
                                                     bottom-0
                                                     left-0
@@ -1312,19 +1312,19 @@ export default function CTASection() {
                                                     duration-500
                                                     group-hover:w-full
                                                 "
-                                            />
-                                        </Link>
-                                    </motion.div>
-                                );
-                            })}
+                                                />
+                                            </Link>
+                                        </motion.div>
+                                    );
+                                })}
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        {isQuoteOpen && (
-            <EnquiryPopup onClose={() => setIsQuoteOpen(false)} />
-        )}
+            </section>
+            {isQuoteOpen && (
+                <EnquiryPopup onClose={() => setIsQuoteOpen(false)} />
+            )}
         </>
     );
 }
