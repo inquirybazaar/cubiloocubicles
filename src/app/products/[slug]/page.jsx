@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 import { allProducts, navabarProducts } from "@/data";
-import { handleCallClick, handleWhatsappClick } from "@/libs/track";
+import TrackedContactLink from "./TrackedContactLink";
 
 /* =========================================================
    CONFIG
@@ -246,7 +246,8 @@ export default async function ProductPage({ params }) {
 
 
                                 {/* WhatsApp */}
-                                <a onClick={() => handleWhatsappClick({ source: "Website", })}
+                                <TrackedContactLink
+                                    type="whatsapp"
                                     href={whatsappUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
@@ -255,18 +256,19 @@ export default async function ProductPage({ params }) {
                                     <MessageCircle size={17} />
 
                                     WHATSAPP US
-                                </a>
+                                </TrackedContactLink>
 
 
                                 {/* Call */}
-                                <a onClick={() => handleCallClick({ source: "Website", })}
+                                <TrackedContactLink
+                                    type="call"
                                     href={`tel:${PHONE_NUMBER}`}
                                     className="inline-flex min-h-[52px] items-center justify-center gap-3 border border-[#071720]/20 bg-transparent px-6 text-xs font-bold tracking-[0.12em] text-[#071720] transition duration-300 hover:border-[#071720] hover:bg-[#071720] hover:text-white"
                                 >
                                     <Phone size={17} />
 
                                     CALL US
-                                </a>
+                                </TrackedContactLink>
                             </div>
                         </div>
 
@@ -597,7 +599,8 @@ export default async function ProductPage({ params }) {
                         </Link>
 
 
-                        <a onClick={() => handleWhatsappClick({ source: "Website", })}
+                        <TrackedContactLink
+                            type="whatsapp"
                             href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
@@ -605,16 +608,17 @@ export default async function ProductPage({ params }) {
                         >
                             <MessageCircle size={17} />
                             WHATSAPP US
-                        </a>
+                        </TrackedContactLink>
 
 
-                        <a onClick={() => handleCallClick({ source: "Website", })}
+                        <TrackedContactLink
+                            type="call"
                             href={`tel:${PHONE_NUMBER}`}
                             className="inline-flex min-h-[54px] items-center justify-center gap-3 border border-[#071720]/40 px-8 text-xs font-bold tracking-[0.15em] bg-[#071720] text-white transition hover:border-white hover:bg-white hover:text-[#071720]"
                         >
                             <Phone size={17} />
                             CALL US
-                        </a>
+                        </TrackedContactLink>
 
                     </div>
                 </div>
