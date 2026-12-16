@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion } from "framer-motion";
 import EnquiryPopup from "../EnquiryPopup";
+import BrochureDownload from "../BrochureDownload";
 
 import {
     FiArrowUpRight,
@@ -542,6 +543,10 @@ function CubicleIllustration() {
 
 export default function CTASection() {
     const [isQuoteOpen, setIsQuoteOpen] = useState(false);
+    const [isBrochureOpen, setIsBrochureOpen] = useState(false);
+
+    const handleBrochureOpen = () => setIsBrochureOpen(true);
+    const handleBrochureClose = () => setIsBrochureOpen(false);
     const sectionRef = useRef(null);
     const productRef = useRef(null);
     const svgRef = useRef(null);
@@ -1166,11 +1171,15 @@ export default function CTASection() {
                                         >
                                             <Link
                                                 href={action.href}
-                                                download={action.download}
                                                 onClick={(event) => {
                                                     if (action.primary) {
                                                         event.preventDefault();
                                                         setIsQuoteOpen(true);
+                                                        return;
+                                                    }
+                                                    if (action.download) {
+                                                        event.preventDefault();
+                                                        handleBrochureOpen();
                                                     }
                                                 }}
                                                 className={`
@@ -1324,6 +1333,13 @@ export default function CTASection() {
             </section>
             {isQuoteOpen && (
                 <EnquiryPopup onClose={() => setIsQuoteOpen(false)} />
+            )}
+            {isBrochureOpen && (
+                <BrochureDownload
+                    isOpen={isBrochureOpen}
+                    onClose={handleBrochureClose}
+                    brochureUrl="/Brochure.pdf"
+                />
             )}
         </>
     );
