@@ -15,7 +15,7 @@ import ToiletCubicleHero from '../LocationComponents/Cubicles/ToiletCubicleHero'
 export default function ToiletCubiclesLocation({city}) {
   return (
     <>
-    <ToiletCubicleHero/>
+    <ToiletCubicleHero city={city} />
     <ToiletCubicleIntro city={city} />
       <Products />
        <Partners />

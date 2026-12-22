@@ -206,11 +206,10 @@ export default function AboutPage() {
             </div>
 
             {/* Main Heading */}
-            <h1 className="about-hero-item text-[#071720] text-5xl font-medium leading-[1.05] tracking-[-0.045em] sm:text-6xl">
-              Trusted expertise. {" "}
-              <br className=" h-10 md:hidden" />
-              <span className="bg-[linear-gradient(90deg,#b8c900_0%,#a9c000_100%)]  bg-clip-text text-transparent">
-                Built to last.
+            <h1 className="about-hero-item text-[#071720] text-4xl font-medium leading-[1.05] tracking-[-0.045em] sm:text-5xl md:text-center">
+              About Cubiloo Cubicles:{" "}
+              <span className="bg-[linear-gradient(90deg,#b8c900_0%,#a9c000_100%)] bg-clip-text text-transparent md:block md:text-center">
+                Toilet Cubicle Manufacturer in India
               </span>
             </h1>
 

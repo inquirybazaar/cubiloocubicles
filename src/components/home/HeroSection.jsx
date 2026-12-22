@@ -444,28 +444,31 @@ export default function HeroSection() {
                         </div>
 
                         {/* Title */}
-                        <h1 className="max-w-[900px] text-4xl md:text-7xl font-semibold leading-[0.9] tracking-[-0.015em]">
-                            <span className="block overflow-hidden pb-1">
-                                <span className="cubiloo-title-line block">
-                                    Complete
-                                </span>
+                        {/* The page's single h1/h2 tags live in MobileBanner; only one hero is displayed at a time. */}
+                        <div role="heading" aria-level={1} className="max-w-[900px] text-4xl md:text-7xl font-semibold leading-[0.9] tracking-[-0.015em]">
+                        <span className="block overflow-hidden pb-1">
+                            <span className="cubiloo-title-line block">
+                                Toilet Cubicle
                             </span>
+                        </span>{" "}
+                        <span className="block overflow-hidden pb-1">
+                            <span className="cubiloo-title-line block">
+                                Manufacturers
+                            </span>
+                        </span>{" "}
+                        <span className="block overflow-hidden pb-1">
+                            <span
+                                className="cubiloo-title-line block bg-clip-text text-transparent"
+                                style={{ backgroundImage: GRADIENT }}
+                            >
+                                in India
+                            </span>
+                        </span>
+                    </div>
 
-                            <span className="block overflow-hidden pb-1">
-                                <span className="cubiloo-title-line block">
-                                    restroom solutions,
-                                </span>
-                            </span>
-
-                            <span className="block overflow-hidden pb-1">
-                                <span
-                                    className="cubiloo-title-line block bg-clip-text text-transparent"
-                                    style={{ backgroundImage: GRADIENT }}
-                                >
-                                    built to last.
-                                </span>
-                            </span>
-                        </h1>
+                    <div role="heading" aria-level={2} className="cubiloo-description mt-4 text-xl font-medium text-white/90 md:text-2xl">
+                        Complete restroom solutions, built to last.
+                    </div>
 
                         {/* Description */}
                         <p className="cubiloo-description sm:block hidden mt-2 max-w-[620px] text-[15px] leading-[1.85] text-white/60">

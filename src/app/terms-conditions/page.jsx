@@ -4,6 +4,9 @@ export const metadata = {
   title: "Terms & Conditions | Cubiloo Cubicles",
   description:
     "Read the terms and conditions governing Cubiloo Cubicles website and services.",
+  alternates: {
+    canonical: "https://www.cubiloocubicles.com/terms-conditions",
+  },
 };
 
 const sections = [

@@ -4,6 +4,9 @@ export const metadata = {
   title: "Shipping Policy | Cubiloo Cubicles",
   description:
     "Read Cubiloo Cubicles' shipping, delivery, tracking, and damaged shipment policy.",
+  alternates: {
+    canonical: "https://www.cubiloocubicles.com/shipping-policy",
+  },
 };
 
 const sections = [

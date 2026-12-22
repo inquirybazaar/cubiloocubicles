@@ -428,7 +428,7 @@ export default function RestroomCubicle({ city = "Delhi" }) {
             {/* HERO SECTION */}
             <Hero
                 eyebrow="PREMIUM RESTROOM SOLUTIONS"
-                title="Restroom Cubicle"
+                title={`Restroom Cubicles in ${city}`}
                 description="Modern, durable and aesthetically designed restroom cubicle solutions engineered for commercial, corporate, institutional and public spaces, ensuring privacy, functionality and lasting performance."
                 tagNumber="01"
                 tagText="RESTROOM CUBICLE SOLUTIONS"

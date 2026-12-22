@@ -453,7 +453,7 @@ export default function CommercialToilet({ city }) {
         <>
             <Hero
                 eyebrow="PREMIUM RESTROOM SOLUTIONS"
-                title="Commercial Toilet Cubicle"
+                title={`Commercial Toilet Cubicles in ${city}`}
                 description="Modern, durable and aesthetically designed toilet cubicle solutions engineered for high-traffic commercial spaces, ensuring privacy, hygiene and lasting performance."
                 tagNumber="01"
                 tagText="COMMERCIAL RESTROOM SOLUTIONS"

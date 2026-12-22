@@ -70,6 +70,9 @@ export async function generateMetadata({ params }) {
             product.metaDescription ||
             product.shortDescription ||
             `Explore ${product.name} by Cubiloo Cubicles.`,
+        alternates: {
+            canonical: `https://www.cubiloocubicles.com/products/${product.slug}`,
+        },
     };
 }
 
@@ -163,8 +166,8 @@ export default async function ProductPage({ params }) {
                                 </span>
                             </div>
 
-                            <h1 className="max-w-3xl  dmsans text-[clamp(2.8rem,6vw,6.5rem)] font-semibold leading-[0.9] tracking-[-0.055em] text-[#071720]">
-                                {product.name}
+                            <h1 className="max-w-3xl  dmsans text-[clamp(2.4rem,4.4vw,4.75rem)] font-semibold leading-[1] tracking-[-0.055em] text-[#071720]">
+                                {product.heading || product.name}
                             </h1>
 
                             <p className="mt-6 max-w-2xl text-lg font-medium leading-8 text-[#071720]/60">

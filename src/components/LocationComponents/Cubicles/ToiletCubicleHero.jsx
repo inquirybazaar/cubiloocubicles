@@ -16,7 +16,7 @@ const cubicleImages = [
 
 ];
 
-export default function ToiletParitionHero() {
+export default function ToiletParitionHero({ city }) {
   const [isMobile, setIsMobile] = useState(false);
   const [viewportWidth, setViewportWidth] = useState(0);
 
@@ -86,7 +86,7 @@ export default function ToiletParitionHero() {
 
         <h1>
           Toilet <br className="mobile-break" />
-          <span>Cubicles Manufacturers</span>
+          <span>Cubicles Manufacturers in {city}</span>
         </h1>
 
         <p className="toilet-hero-description">

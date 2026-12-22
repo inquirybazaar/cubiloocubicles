@@ -4,6 +4,9 @@ export const metadata = {
   title: "Return & Refund Policy | Cubiloo Cubicles",
   description:
     "Read the return, refund, replacement, and cancellation policy for Cubiloo Cubicles.",
+  alternates: {
+    canonical: "https://www.cubiloocubicles.com/return-refund",
+  },
 };
 
 const sections = [

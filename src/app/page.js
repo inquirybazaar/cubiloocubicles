@@ -21,9 +21,12 @@ import Testimonials from "@/components/home/Testimonials";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 
 export const metadata = {
-  title: "Toilet Cubicle Manufacturer in India | Cubiloo Cubicles",
+  title: "Toilet Cubicle Manufacturers in India | Cubiloo Cubicles",
   description:
-    "Since 2000, Cubiloo Cubicles has designed, made and installed toilet cubicles, restroom partitions and urinal panels for offices, malls, schools and airports.",
+    "Cubiloo Cubicles is a toilet cubicle manufacturer in India since 2000. Explore Maxi, Duro, Neo and Kiddiez cubicles for offices. Get a free quote today.",
+  alternates: {
+    canonical: "https://www.cubiloocubicles.com/",
+  },
 };
 
 export default function Home() {

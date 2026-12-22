@@ -4,6 +4,9 @@ export const metadata = {
   title: "Privacy Policy | Cubiloo Cubicles",
   description:
     "Read how Cubiloo Cubicles collects, uses, and protects personal information.",
+  alternates: {
+    canonical: "https://www.cubiloocubicles.com/privacy-policy",
+  },
 };
 
 const sections = [

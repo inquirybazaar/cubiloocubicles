@@ -271,11 +271,11 @@ export default function ContactPage() {
                         </div>
 
                         {/* Main Heading */}
-                        <h1 className="about-hero-item text-[#fff] text-5xl font-medium leading-[0.98] tracking-[-0.045em] sm:text-7xl">
-                            Let's build {" "}
-                            <span className="bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-[#fff]">
-                                your space.
-                            </span>
+                        <h1 className="about-hero-item text-[#fff] text-4xl font-medium leading-[1.05] tracking-[-0.045em] sm:text-6xl">
+                          Contact Cubiloo Cubicles{" "}
+                          <span className="bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-[#fff]">
+                            for a Toilet Cubicle Quote
+                          </span>
                         </h1>
 
                         {/* Buttons */}

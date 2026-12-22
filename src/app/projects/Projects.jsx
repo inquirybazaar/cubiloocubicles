@@ -62,11 +62,11 @@ export default function Projects() {
                         </div>
 
                         {/* Main Heading */}
-                        <h1 className="about-hero-item text-[#071720] text-5xl font-medium leading-[0.98] tracking-[-0.045em] sm:text-6xl">
-                            Spaces We've {" "}
-                            <span className="bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-transparent">
-                                Beautifully Realized.
-                            </span>
+                        <h1 className="about-hero-item text-[#071720] text-4xl font-medium leading-[1.05] tracking-[-0.045em] sm:text-6xl">
+                          Toilet Cubicle Projects{" "}
+                          <span className="bg-[linear-gradient(90deg,#b8c900_0%,#dddf00_35%,#f0f542_65%,#a9c000_100%)] bg-clip-text text-transparent">
+                            by Cubiloo Cubicles
+                          </span>
                         </h1>
 
                         {/* Buttons */}

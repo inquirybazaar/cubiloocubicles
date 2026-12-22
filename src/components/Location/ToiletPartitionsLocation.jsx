@@ -17,7 +17,7 @@ export default function ToiletPartitionsLocation({city}) {
   return (
     <>
 
-    <ToiletParitionHero/>
+    <ToiletParitionHero city={city} />
     <ToiletParitionIntro city={city}/>
     <Products />
      <Partners />

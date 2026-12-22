@@ -10,7 +10,7 @@ const partitionCities = [
   { label: "Bengaluru", href: "/toilet-partitions-manufacturer-in-bengaluru/" },
   { label: "Hyderabad", href: "/toilet-partitions-manufacturer-in-hyderabad/" },
   { label: "Ahmadabad", href: "/toilet-partitions-manufacturer-in-ahmadabad/" },
-  { label: "Pune", href: "/toilet-partitions-manufa cturer-in-pune/" },
+  { label: "Pune", href: "/toilet-partitions-manufacturer-in-pune/" },
   { label: "Surat", href: "/toilet-partitions-manufacturer-in-surat/" },
   { label: "Jaipur", href: "/toilet-partitions-manufacturer-in-jaipur/" },
   { label: "Kanpur", href: "/toilet-partitions-manufacturer-in-kanpur/" },

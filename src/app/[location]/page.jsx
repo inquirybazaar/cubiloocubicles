@@ -13,6 +13,14 @@ const cubiclePrefix = "toilet-cubicles-manufacturers-in-";
 const commercialPrefix = "commercial-toilet-cubicle-in-";
 const restroomPrefix = "restroom-cubicle-in-";
 
+// Page-specific meta descriptions that replace the default city template.
+const descriptionOverrides = {
+  "toilet-cubicles-manufacturers-in-delhi":
+    "Cubiloo is a trusted toilet cubicles manufacturer in Delhi. Explore durable, stylish toilet cubicle systems for offices, malls and schools. Get a quote.",
+  "toilet-partitions-manufacturer-in-delhi":
+    "Toilet partitions manufacturer in Delhi. Cubiloo offers durable partition systems with quality materials, modern designs and professional installation.",
+};
+
 async function getLocationData(location) {
   if (location.startsWith(partitionPrefix)) {
     const city = location.replace(partitionPrefix, "");
@@ -104,9 +112,9 @@ export async function generateMetadata({ params }) {
 
   return {
     title: data.title,
-    description: data.description,
+    description: descriptionOverrides[location] || data.description,
     alternates: {
-      canonical: `/${location}/`,
+      canonical: `https://www.cubiloocubicles.com/${location}`,
     },
   };
 }

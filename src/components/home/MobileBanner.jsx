@@ -209,25 +209,27 @@ export default function MobileHeroBanner() {
                     <h1 className="text-[clamp(37px,5vw,10px)] font-semibold leading-[0.98] tracking-[-0.015em]">
                         <span className="block overflow-hidden pb-1">
                             <span className="mobile-wall-title-line block">
-                                Complete
+                                Toilet Cubicle
                             </span>
-                        </span>
-
-                        <span className="block text-nowrap overflow-hidden">
+                        </span>{" "}
+                        <span className="block overflow-hidden pb-1">
                             <span className="mobile-wall-title-line block">
-                                Restroom   Solutions.
+                                Manufacturers
                             </span>
-                        </span>
-
-                        <span className="mt-2 block overflow-hidden pb-1">
+                        </span>{" "}
+                        <span className="block overflow-hidden pb-1">
                             <span
                                 className="mobile-wall-title-line block bg-clip-text text-transparent"
                                 style={{ backgroundImage: GRADIENT }}
                             >
-                                Built to Last.
+                                in India
                             </span>
                         </span>
                     </h1>
+
+                    <h2 className="mobile-wall-description mt-4 text-lg font-medium leading-snug text-white">
+                        Complete restroom solutions, built to last.
+                    </h2>
 
                     <p className="mobile-wall-description mt-5 max-w-[320px] text-[14px] leading-[1.75] text-white/85">
                         Premium toilet cubicles and modern restroom partitions,

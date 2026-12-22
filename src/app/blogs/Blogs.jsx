@@ -100,12 +100,11 @@ export default function Blogs() {
                         </span>
                     </div>
 
-                    <h1 className="max-w-4xl text-5xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl lg:text-[90px]">
-                        Ideas that shape
-                        <br />
-                        <span className="bg-clip-text text-transparent" style={{ backgroundImage: BLOG_GRADIENT }}>
-                            better spaces.
-                        </span>
+                    <h1 className="max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl lg:text-[76px]">
+                      Toilet Cubicle &amp;{" "}
+                      <span className="bg-clip-text text-transparent" style={{ backgroundImage: BLOG_GRADIENT }}>
+                        Washroom Design Blog
+                      </span>
                     </h1>
 
                     <div className="mt-5 flex items-center gap-3 text-sm text-white/70">

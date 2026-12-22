@@ -4,7 +4,10 @@ import Products from './Products'
 export const metadata = {
     title: "Toilet Cubicles & Restroom Partitions | Cubiloo Cubicles",
     description:
-        "Explore toilet cubicle systems in Classic, Luxe and Kids ranges, plus urinal modesty panels. HPL, compact laminate and stainless steel options in custom sizes.",
+        "Browse Cubiloo toilet cubicles in Classic and Kids ranges, plus urinal modesty panels. HPL, compact laminate and stainless steel in custom sizes.",
+    alternates: {
+        canonical: "https://www.cubiloocubicles.com/products",
+    },
 };
 
 export default async function page({ searchParams }) {
