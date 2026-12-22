@@ -26,20 +26,20 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "LocalBusiness"],
+      "@type": "Organization",
       "@id": "https://www.cubiloocubicles.com/#organization",
       name: "Cubiloo Cubicles",
       url: "https://www.cubiloocubicles.com/",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.cubiloocubicles.com/logo.png",
+        url: "https://www.cubiloocubicles.com/logo2.webp",
       },
-      image: "https://www.cubiloocubicles.com/new1.webp",
+      image: "https://www.cubiloocubicles.com/maxi-pro-2.webp",
       description:
-        "Since 2000, Cubiloo Cubicles has designed, made and installed toilet cubicles, restroom partitions and urinal panels for offices, malls, schools and airports.",
+        "Cubiloo Cubicles designs, makes and installs toilet cubicles, restroom partitions and urinal modesty panels for offices, malls, schools, hospitals and airports across India.",
       foundingDate: "2000",
-      telephone: "+91-9797977832",
       email: "cubiloocubicles@gmail.com",
+      telephone: "+919797977832",
       address: {
         "@type": "PostalAddress",
         streetAddress: "11th Floor, Urbtech Trade Centre, Block B, Sector 132",
@@ -48,34 +48,29 @@ const structuredData = {
         postalCode: "201304",
         addressCountry: "IN",
       },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: "+919797977832",
+          contactType: "sales",
+          areaServed: "IN",
+          availableLanguage: ["English", "Hindi"],
+        },
+        {
+          "@type": "ContactPoint",
+          telephone: "+917837830803",
+          contactType: "customer support",
+          areaServed: "IN",
+          availableLanguage: ["English", "Hindi"],
+        },
+      ],
       areaServed: {
         "@type": "Country",
         name: "India",
       },
-      contactPoint: [
-        {
-          "@type": "ContactPoint",
-          telephone: "+91-9797977832",
-          contactType: "sales",
-          areaServed: "IN",
-        },
-        {
-          "@type": "ContactPoint",
-          telephone: "+91-7837830803",
-          contactType: "customer service",
-          areaServed: "IN",
-        },
-      ],
       sameAs: [
         "https://www.facebook.com/p/Cubiloo-Cubicles-61593586059881/",
         "https://www.instagram.com/cubiloocubicles/",
-      ],
-      knowsAbout: [
-        "Toilet cubicles",
-        "Restroom partitions",
-        "Urinal modesty panels",
-        "Washroom cubicle hardware",
-        "Commercial washroom installation",
       ],
     },
     {

@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 
 import { allProducts, navabarProducts } from "@/data";
+import JsonLd from "@/components/JsonLd";
+import { getProductSchema } from "@/libs/schema";
 import TrackedContactLink from "./TrackedContactLink";
 
 /* =========================================================
@@ -126,6 +128,7 @@ export default async function ProductPage({ params }) {
 
     return (
         <main className="overflow-hidden bg-[#f5f3ee] text-[#071720]">
+            <JsonLd data={getProductSchema(product)} />
             <section className="relative border-b border-[#071720]/10 bg-[#f5f3ee] pt-25 md:pt-30">
                 {/* Architectural background */}
                 <div className="pointer-events-none absolute inset-0 overflow-hidden">

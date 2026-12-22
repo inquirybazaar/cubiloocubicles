@@ -11,6 +11,8 @@ import {
 } from "lucide-react";
 import { connectDB } from "@/libs/db";
 import Blog from "@/models/Blog";
+import JsonLd from "@/components/JsonLd";
+import { getBlogSchema } from "@/libs/schema";
 import sanitizeHtml from "sanitize-html";
 
 export const runtime = "nodejs";
@@ -114,6 +116,7 @@ export default async function BlogDetailPage({ params }) {
 
     return (
         <main className="min-h-screen bg-white text-[#121212]">
+            <JsonLd data={getBlogSchema(blog)} />
             {/* HERO */}
             <section className="relative overflow-hidden bg-[#121212] px-5 pb-10 pt-30 text-white sm:px-8 lg:pb-15 lg:pt-34">
                 <div
