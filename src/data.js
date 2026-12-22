@@ -177,9 +177,9 @@ export const allProducts = [
         name: "Duro",
         slug: "duro",
         image: "/products/duro.webp",
-        metaTitle: "Duro Toilet Cubicles | Grade 316 Stainless Steel | Cubiloo",
+        metaTitle: "Duro Stainless Steel Toilet Cubicles | Grade 316 | Cubiloo",
         metaDescription:
-          "Duro toilet cubicles feature Grade 316 SS adjustable feet, SS U-channels and secure floor anchoring, with raised floor clearance for easy cleaning.",
+          "Duro stainless steel toilet cubicles with Grade 316 SS feet, SS U-channels and secure floor anchoring. 150 mm floor clearance for easy cleaning.",
         shortDescription:
           "The DURO Series is engineered for strength, stability, and long-term performance. With Grade 316 stainless steel supports, secure floor anchoring, and reinforced panel connections, DURO provides a robust restroom partition for demanding commercial washrooms.",
         hardwareImg: "/hardware1/duro1.webp",
@@ -250,9 +250,9 @@ dimensions: [
         name: "Duro Pro",
         slug: "duro-pro",
         image: "/duropro22.webp",
-        metaTitle: "Duro Pro Toilet Cubicles | SS 316 Top Pipe System | Cubiloo",
+        metaTitle: "Duro Pro Stainless Steel Toilet Cubicles | SS 316 | Cubiloo",
         metaDescription:
-          "Duro Pro toilet cubicles combine Grade 316 stainless steel feet, reinforced SS U-channels and a stable top pipe system for demanding commercial washrooms.",
+          "Duro Pro stainless steel toilet cubicles with Grade 316 SS feet, reinforced SS U-channels and secure floor fixing for demanding commercial washrooms.",
         shortDescription:
           "The DURO PRO Series is engineered for strength, stability, and lasting performance in demanding washroom environments. Its stainless steel construction and reinforced panel support create a reliable toilet cubicle designed for everyday commercial use.",
 
@@ -835,9 +835,9 @@ dimensions: [
         name: "Kiddiez",
         slug: "kiddiez",
         image: "/products/kids2.webp",
-        metaTitle: "Kiddiez Kids Toilet Cubicles | School Washrooms | Cubiloo",
+        metaTitle: "Kiddiez School Toilet Cubicles for Kids | Cubiloo Cubicles",
         metaDescription:
-          "Kiddiez modular toilet cubicles for children, with child-friendly stainless steel hardware, adjustable legs and a sturdy aluminium frame for school washrooms.",
+          "Kiddiez school toilet cubicles for children, with child-friendly hardware, adjustable nylon legs and a sturdy aluminium frame. Get a quote today.",
         shortDescription:
           "The KIDDIEZ Series is a thoughtfully designed modular toilet cubicle partition created for children’s washrooms. It combines durable construction, safe and practical hardware, easy maintenance, and a clean, friendly design for schools and other high-use spaces.",
 
@@ -1154,9 +1154,9 @@ dimensions: [
         slug: "urinal-modesty-panels",
         image: "/Commercial Urinal Partitions.webp",
         metaTitle:
-          "Urinal Modesty Panels | 12 mm Compact Laminate | Cubiloo",
+          "Urinal Partition Panels | 12 mm Compact Laminate | Cubiloo",
         metaDescription:
-          "Urinal modesty panels in 12 mm compact laminate with a phenolic core, optional anti-scratch and anti-fungal coating, many colours, sizes from 450 × 900 mm.",
+          "Urinal partition panels in 12 mm compact laminate with phenolic core. Optional anti-scratch and anti-fungal coating, many colours, sizes from 450 × 900 mm.",
         shortDescription:
           "Our Urinal Modesty Panels provide a stylish, durable, and hygienic privacy solution for modern public restrooms. Manufactured from high-quality compact-grade laminates with a strong phenolic core and a minimum thickness of 12 mm, these panels are designed for high-traffic environments. Available in multiple colours, finishes, and standard sizes, they offer excellent privacy, strength, easy maintenance, and long-lasting performance.",
 
