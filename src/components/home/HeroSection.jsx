@@ -140,7 +140,7 @@ function formatNumber(value, index) {
 
 function ImageColumn({ images, index }) {
     return (
-        <div className={`cubiloo-wall-col cubiloo-wall-col-${index}`}>
+        <div className={`cubiloo-wall-col  cubiloo-wall-col-${index}`}>
             <div
                 className="cubiloo-wall-track"
                 data-direction={index % 2 === 0 ? "up" : "down"}
@@ -425,7 +425,7 @@ export default function HeroSection() {
                     <div className="relative z-20 pb-8 lg:pb-12">
 
                         {/* Announcement Badge */}
-                        <div className="cubiloo-badge mb-4 inline-flex max-w-full items-center gap-3 rounded-full border border-[#dddf00]/40 bg-[#dddf00]/[0.08] p-1.5 pr-3 shadow-[0_0_35px_rgba(239,172,57,0.08)] sm:mb-5">
+                        <div className="cubiloo-badge mb-4 mt-4 inline-flex max-w-full items-center gap-3 rounded-full border border-[#dddf00]/40 bg-[#dddf00]/[0.08] p-1.5 pr-3 shadow-[0_0_35px_rgba(239,172,57,0.08)] sm:mb-5">
                             <span
                                 className="rounded-full px-2 sm:px-4 py-2 text-xs font-bold uppercase text-black"
                                 style={{ background: GRADIENT }}
