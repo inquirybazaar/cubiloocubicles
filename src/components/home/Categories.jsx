@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { navabarProducts } from "@/data";
@@ -29,6 +29,46 @@ const FILTERS = [
     value: "pd-doors-and-urinal-partitions",
   },
 ];
+
+const MARQUEE_MESSAGES = [
+  "Have a Wonderful Year!",
+  "Here's to 2027!",
+  "New Year Cheers!",
+];
+
+// Repeated so one group is always wider than the screen.
+const MARQUEE_ITEMS = Array.from(
+  { length: 6 },
+  () => MARQUEE_MESSAGES
+).flat();
+
+function NewYearMarquee() {
+  return (
+    <div
+      className="overflow-hidden py-3 bg-[#A5142A] text-[#fff] sm:py-4"
+     
+    >
+      <p className="sr-only">{MARQUEE_MESSAGES.join(" ")}</p>
+
+      {/* Two identical groups: sliding by one group loops seamlessly. */}
+      <div aria-hidden="true" className="new-year-marquee flex w-max">
+        {[0, 1].map((group) => (
+          <div key={group} className="flex shrink-0 items-center">
+            {MARQUEE_ITEMS.map((message, index) => (
+              <span
+                key={index}
+                className="flex items-center whitespace-nowrap text-[15px] font-bold tracking-wide sm:text-[18px]"
+              >
+                {message}
+                <Sparkles size={18} className="mx-6 shrink-0 sm:mx-8" />
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export default function Categories() {
   const sectionRef = useRef(null);
@@ -86,9 +126,10 @@ export default function Categories() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="relative overflow-hidden bg-[#f5f3ed] py-6 sm:py-12 lg:py-15">
+    <section ref={sectionRef} className="relative overflow-hidden bg-[#f5f3ed]">
+      <NewYearMarquee />
 
-      <div className="mx-auto max-w-[1900px] px-5 sm:px-8 lg:px-9">
+      <div className="mx-auto max-w-[1900px] px-5 py-6 sm:px-8 sm:py-12 lg:px-9 lg:py-15">
         {/* HEADING */}
         <div className="category-heading mb-5 flex flex-col justify-between gap-8 md:flex-row md:items-end lg:mb-8">
           <div>

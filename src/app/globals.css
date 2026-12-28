@@ -487,3 +487,47 @@ h6 {
     transform-origin: center;
   }
 }
+
+
+/* Navbar LED string lights: glow on, then off */
+.led-lit {
+  animation: led-blink 1.8s ease-in-out infinite;
+}
+
+@keyframes led-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  60%,
+  90% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* New Year marquee above the home page categories */
+.new-year-marquee {
+  animation: new-year-marquee 60s linear infinite;
+}
+
+.new-year-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes new-year-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .led-lit,
+  .new-year-marquee {
+    animation: none;
+  }
+}

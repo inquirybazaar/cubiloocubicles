@@ -1,7 +1,6 @@
-
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -44,13 +43,133 @@ const SOCIAL_LINKS = [
   },
 ];
 
+const LED_COLORS = ["#F7C948", "#43B581", "#FF7892"];
+
+// One 240px wide segment of the string: bulb positions along the wire.
+const LED_BULBS = [
+  { x: 15, y: 7 },
+  { x: 45, y: 13 },
+  { x: 75, y: 13 },
+  { x: 105, y: 7 },
+  { x: 135, y: 7 },
+  { x: 165, y: 13 },
+  { x: 195, y: 13 },
+  { x: 225, y: 7 },
+];
+
+const LED_SEGMENT_WIDTH = 240;
+// Enough segments to cover the navbar's 1560px max width; the rest is clipped.
+const LED_SEGMENTS = 7;
+
+// Responsive LED string lights for the floating navbar.
+// Each color blinks in turn (see .led-lit in globals.css).
+function LEDLights() {
+  const glowId = useId();
+
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-x-4 top-0 z-10 h-[36px] overflow-hidden lg:inset-x-6"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        focusable="false"
+        className="block h-full w-full"
+      >
+        <defs>
+          {LED_COLORS.map((color, index) => (
+            <radialGradient key={color} id={`${glowId}-${index}`}>
+              <stop offset="0%" stopColor={color} stopOpacity="0.9" />
+              <stop offset="45%" stopColor={color} stopOpacity="0.4" />
+              <stop offset="100%" stopColor={color} stopOpacity="0" />
+            </radialGradient>
+          ))}
+        </defs>
+
+        {Array.from({ length: LED_SEGMENTS }, (_, segment) => (
+          <g
+            key={segment}
+            transform={`translate(${segment * LED_SEGMENT_WIDTH}, 0)`}
+          >
+            {/* Curved hanging wire */}
+            <path
+              d="M0 2 Q60 25 120 2 Q180 25 240 2"
+              fill="none"
+              stroke="#789480"
+              strokeWidth="1.5"
+            />
+
+            {LED_BULBS.map(({ x, y }, index) => {
+              const colorIndex =
+                (segment * LED_BULBS.length + index) % LED_COLORS.length;
+              const color = LED_COLORS[colorIndex];
+
+              return (
+                <g key={x} transform={`translate(${x}, ${y})`}>
+                  <rect
+                    x="-2.5"
+                    y="0"
+                    width="5"
+                    height="5"
+                    rx="1"
+                    fill="#42604D"
+                  />
+
+                  {/* Bulb when off */}
+                  <ellipse
+                    cx="0"
+                    cy="9"
+                    rx="3.8"
+                    ry="6"
+                    fill={color}
+                    opacity="0.25"
+                  />
+
+                  {/* Bulb and glow when on */}
+                  <g
+                    className="led-lit"
+                    style={{ animationDelay: `${colorIndex * -0.6}s` }}
+                  >
+                    <circle
+                      cx="0"
+                      cy="9"
+                      r="14"
+                      fill={`url(#${glowId}-${colorIndex})`}
+                    />
+                    <ellipse cx="0" cy="9" rx="3.8" ry="6" fill={color} />
+                    <ellipse
+                      cx="0"
+                      cy="9"
+                      rx="1.8"
+                      ry="3.5"
+                      fill="white"
+                      opacity="0.75"
+                    />
+                  </g>
+                </g>
+              );
+            })}
+          </g>
+        ))}
+      </svg>
+    </div>
+  );
+}
+
 export default function Navbar() {
   const pathname = usePathname();
+
+  // Do not mount navbar effects on admin pages.
+  if (pathname.startsWith("/admin")) {
+    return null;
+  }
+
+  return <NavbarContent pathname={pathname} />;
+}
+
+function NavbarContent({ pathname }) {
   const router = useRouter();
 
-  if (pathname.startsWith("/admin")) {
-    return null; // Don't render the navbar on admin or dashboard pages
-  }
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
@@ -194,16 +313,19 @@ export default function Navbar() {
         className="fixed left-0 right-0 top-0 z-[100] px-3 pt-3 sm:px-5 lg:px-8 lg:pt-4"
       >
         <div
-          className={`relative mx-auto max-w-[1560px] rounded-[22px] border transition-all duration-500 lg:rounded-[24px] ${navbarScrolled
+          className={`relative mx-auto max-w-[1560px] rounded-[22px] border pt-[26px] transition-all duration-500 lg:rounded-[24px] ${navbarScrolled
             ? "border-white/15 bg-[#111114] shadow-[0_20px_70px_rgba(0,0,0,0.35)]"
             : "border-white/10 bg-[#111114]/45 backdrop-blur-xl"
             }`}
         >
           {/* Gradient line */}
-          <div
+          {/* <div
             className="pointer-events-none absolute inset-x-10 top-0 h-px opacity-70"
             style={{ background: GRADIENT }}
-          />
+          /> */}
+
+          {/* Festive LED string lights */}
+          <LEDLights />
 
           {/* DESKTOP HEADER */}
           <div className="hidden h-[80px] items-center justify-between gap-5 px-5 lg:flex xl:px-7">
@@ -303,7 +425,7 @@ export default function Navbar() {
                       }}
                       className="absolute left-1/2 top-full z-50 w-[min(1000px,90vw)] -translate-x-1/2 pt-3"
                     >
-                      <div className="grid max-h-[min(650px,calc(100vh-125px))] grid-cols-1 gap-3 overflow-y-auto rounded-[22px] border border-black/5 bg-white p-3 shadow-[0_25px_80px_rgba(0,0,0,0.28)] lg:overflow-visible lg:p-4">
+                      <div className="grid max-h-[min(650px,calc(100vh-151px))] grid-cols-1 gap-3 overflow-y-auto rounded-[22px] border border-black/5 bg-white p-3 shadow-[0_25px_80px_rgba(0,0,0,0.28)] lg:overflow-visible lg:p-4">
 
                         <section className="min-w-0 px-1 py-1">
                           <div className="mb-3 flex items-center justify-between gap-3 px-1">
@@ -589,7 +711,7 @@ export default function Navbar() {
                 stiffness: 280,
                 damping: 30,
               }}
-              className="fixed bottom-0 right-0 top-0 z-[95] w-full max-w-[390px] overflow-y-auto border-l border-white/10 bg-[#111114] px-6 pb-8 pt-[110px] lg:hidden"
+              className="fixed bottom-0 right-0 top-0 z-[95] w-full max-w-[390px] overflow-y-auto border-l border-white/10 bg-[#111114] px-6 pb-8 pt-[136px] lg:hidden"
             >
               <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.25em] text-[#dddf00]">
                 Navigation
