@@ -31,9 +31,9 @@ const FILTERS = [
 ];
 
 const MARQUEE_MESSAGES = [
-  "Have a Wonderful Year!",
-  "Here's to 2027!",
-  "New Year Cheers!",
+  "Happy New Year 2027",
+  "Thank you for shopping with us this year",
+  "Wishing you good health and good company",
 ];
 
 // Repeated so one group is always wider than the screen.
